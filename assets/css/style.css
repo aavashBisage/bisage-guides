@@ -1,0 +1,225 @@
+/* BISage guides — one stylesheet for every page. */
+
+:root {
+  --brand: #1d4ed8;
+  --brand-soft: #e8eefc;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --line: #e5e7eb;
+  --bg: #ffffff;
+  --bg-soft: #f8fafc;
+  --code-bg: #f1f5f9;
+  --note: #2563eb;
+  --tip: #059669;
+  --warn: #d97706;
+  --header-h: 56px;
+  --sidebar-w: 270px;
+  --toc-w: 220px;
+  --radius: 8px;
+  font-size: 100%;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --brand: #7aa2ff;
+    --brand-soft: #1c2742;
+    --text: #e5e7eb;
+    --muted: #9ca3af;
+    --line: #2d3340;
+    --bg: #12151c;
+    --bg-soft: #181c25;
+    --code-bg: #222836;
+  }
+  figure img { box-shadow: 0 0 0 1px var(--line); }
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-padding-top: calc(var(--header-h) + 16px); }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--bg);
+}
+
+a { color: var(--brand); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ---------- header ---------- */
+.site-header {
+  position: sticky; top: 0; z-index: 20;
+  height: var(--header-h);
+  display: flex; align-items: center; gap: 12px;
+  padding: 0 20px;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+.site-header .brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 600; }
+.site-header .brand:hover { text-decoration: none; }
+.site-header .brand img { height: 28px; width: auto; }
+.site-header .brand span { color: var(--muted); font-weight: 400; }
+.menu-toggle {
+  display: none;
+  border: 1px solid var(--line); background: var(--bg-soft); color: var(--text);
+  border-radius: 6px; padding: 4px 10px; font-size: 1.1rem; cursor: pointer;
+}
+
+/* ---------- layout ---------- */
+.layout {
+  display: grid;
+  grid-template-columns: var(--sidebar-w) minmax(0, 1fr) var(--toc-w);
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.sidebar, .toc {
+  position: sticky; top: var(--header-h);
+  height: calc(100vh - var(--header-h));
+  overflow-y: auto;
+  padding: 24px 16px;
+  font-size: .92rem;
+}
+.sidebar { border-right: 1px solid var(--line); }
+.sidebar h3 {
+  margin: 18px 8px 6px; font-size: .75rem; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--muted);
+}
+.sidebar h3:first-child { margin-top: 0; }
+.sidebar ul { list-style: none; margin: 0; padding: 0; }
+.sidebar li, .toc li { margin: 0; }
+.sidebar a {
+  display: block; padding: 6px 10px; border-radius: 6px; color: var(--text);
+}
+.sidebar a:hover { background: var(--bg-soft); text-decoration: none; }
+.sidebar a.active { background: var(--brand-soft); color: var(--brand); font-weight: 600; }
+
+.toc { font-size: .85rem; }
+.toc strong { display: block; margin-bottom: 8px; color: var(--muted); font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; }
+.toc ul { list-style: none; padding: 0; margin: 0; border-left: 1px solid var(--line); }
+.toc a { display: block; padding: 3px 12px; color: var(--muted); }
+.toc a:hover { color: var(--brand); text-decoration: none; }
+
+main {
+  padding: 32px 48px 80px;
+  min-width: 0;
+}
+main > * { max-width: 860px; }
+
+/* ---------- typography ---------- */
+h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 12px; }
+h2 { font-size: 1.45rem; margin: 48px 0 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+h3 { font-size: 1.12rem; margin: 28px 0 8px; }
+.lead { font-size: 1.1rem; color: var(--muted); margin-top: 0; }
+p, li { margin: 0 0 10px; }
+code, kbd {
+  font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+  font-size: .88em; background: var(--code-bg); padding: 1px 5px; border-radius: 4px;
+}
+.ui { font-weight: 600; }               /* a label as it reads on screen */
+
+table { border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: .93rem; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--bg-soft); }
+
+/* ---------- steps ---------- */
+ol.steps { counter-reset: step; list-style: none; padding-left: 0; }
+ol.steps > li {
+  counter-increment: step;
+  position: relative; padding-left: 42px; margin-bottom: 14px;
+}
+ol.steps > li::before {
+  content: counter(step);
+  position: absolute; left: 0; top: 0;
+  width: 28px; height: 28px; border-radius: 50%;
+  background: var(--brand); color: #fff;
+  display: grid; place-items: center; font-size: .85rem; font-weight: 700;
+}
+
+/* ---------- role badge (who does this step) ---------- */
+.role {
+  display: inline-block; font-size: .78rem; font-weight: 600;
+  padding: 2px 10px; border-radius: 999px;
+  background: var(--brand-soft); color: var(--brand);
+  margin-bottom: 8px;
+}
+
+/* ---------- callouts ---------- */
+.callout {
+  border-left: 4px solid var(--note);
+  background: var(--bg-soft);
+  padding: 10px 16px; margin: 16px 0; border-radius: 0 var(--radius) var(--radius) 0;
+}
+.callout > :last-child { margin-bottom: 0; }
+.callout .title { font-weight: 700; display: block; margin-bottom: 2px; }
+.callout.tip { border-color: var(--tip); }
+.callout.warn { border-color: var(--warn); }
+
+/* ---------- screenshots ---------- */
+figure { margin: 16px 0 24px; }
+figure img {
+  display: block; max-width: 100%; height: auto;
+  border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, .06);
+  cursor: zoom-in;
+}
+figure.phone img { max-width: 340px; }
+figcaption { font-size: .85rem; color: var(--muted); margin-top: 6px; }
+
+.lightbox {
+  position: fixed; inset: 0; z-index: 50;
+  background: rgba(0, 0, 0, .82);
+  display: none; align-items: center; justify-content: center;
+  padding: 24px; cursor: zoom-out;
+}
+.lightbox.open { display: flex; }
+.lightbox img { max-width: 100%; max-height: 100%; border-radius: 6px; background: #fff; }
+
+/* ---------- cards on landing pages ---------- */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin: 20px 0; }
+.card {
+  display: block; padding: 18px; border: 1px solid var(--line); border-radius: var(--radius);
+  color: var(--text); background: var(--bg);
+}
+.card:hover { border-color: var(--brand); text-decoration: none; }
+.card strong { display: block; color: var(--brand); margin-bottom: 4px; }
+.card span { color: var(--muted); font-size: .92rem; }
+
+/* ---------- stage flow ---------- */
+.flow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 16px 0; }
+.flow .stage { padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg-soft); font-size: .88rem; font-weight: 600; }
+.flow .arrow { color: var(--muted); }
+
+/* ---------- prev / next ---------- */
+.pager { display: flex; justify-content: space-between; gap: 16px; margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); }
+.pager a { display: block; padding: 10px 14px; border: 1px solid var(--line); border-radius: var(--radius); }
+.pager a:hover { border-color: var(--brand); text-decoration: none; }
+.pager small { display: block; color: var(--muted); }
+.pager .next { margin-left: auto; text-align: right; }
+
+.site-footer { color: var(--muted); font-size: .85rem; margin-top: 40px; }
+
+/* ---------- small screens ---------- */
+@media (max-width: 1200px) {
+  .layout { grid-template-columns: var(--sidebar-w) minmax(0, 1fr); }
+  .toc { display: none; }
+}
+@media (max-width: 860px) {
+  .menu-toggle { display: inline-block; }
+  .layout { grid-template-columns: minmax(0, 1fr); }
+  .sidebar {
+    position: fixed; left: 0; top: var(--header-h); z-index: 15;
+    width: var(--sidebar-w); background: var(--bg);
+    transform: translateX(-100%); transition: transform .2s;
+  }
+  body.nav-open .sidebar { transform: none; box-shadow: 4px 0 20px rgba(0, 0, 0, .15); }
+  main { padding: 24px 18px 60px; }
+}
+
+@media print {
+  .site-header, .sidebar, .toc, .pager { display: none; }
+  .layout { display: block; }
+  figure img { box-shadow: none; }
+}

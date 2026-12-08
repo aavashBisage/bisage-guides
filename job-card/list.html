@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The job card list · Job Card · BISage Guides</title>
+  <link rel="icon" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="menu-toggle" aria-label="Open the menu">&#9776;</button>
+    <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="BISage"> BISage <span>Guides</span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
+    <main>
+      <h1>The job card list</h1>
+      <p class="lead">Left sidebar → <span class="ui">Job Card → Job Card</span>. The list opens first.</p>
+
+      <figure><img src="img/01-list.png" alt="The Job Card list" loading="lazy"></figure>
+
+      <h2 id="counts">Stage counts</h2>
+      <p>The cards at the top count the job cards of every office you can see: <span class="ui">Total Job Cards</span>,
+        <span class="ui">In Progress</span>, <span class="ui">Awaiting Parts</span>, <span class="ui">QC Pending</span>,
+        <span class="ui">Ready for Delivery</span> and <span class="ui">Delivered</span>. Click a card to show only that
+        stage; click it again, or <span class="ui">Total Job Cards</span>, to show all.</p>
+
+      <h2 id="columns">Columns</h2>
+      <table>
+        <tr><th>Column</th><th>What it shows</th></tr>
+        <tr><td><span class="ui">Job Card No.</span></td><td>The job card's number</td></tr>
+        <tr><td><span class="ui">Customer</span>, <span class="ui">Vehicle / Model</span>, <span class="ui">Reg. No.</span></td><td>Who brought which vehicle</td></tr>
+        <tr><td><span class="ui">Branch</span></td><td>The office the job card belongs to</td></tr>
+        <tr><td><span class="ui">Warranty</span></td><td>The warranty type, if any</td></tr>
+        <tr><td><span class="ui">Received</span>, <span class="ui">Delivered</span></td><td>When the vehicle came in and when it was handed back</td></tr>
+        <tr><td><span class="ui">Job Status</span></td><td>The stage it is at now</td></tr>
+      </table>
+
+      <h2 id="search">Search and filters</h2>
+      <p>The search box finds a <strong>job card number, VIN, registration number, customer or vehicle model</strong>.
+        A registration or VIN is found however it is spaced: <em>LU5PA2286</em> finds <em>LU 5 PA 2286</em>.</p>
+      <figure><img src="img/15-list-search.png" alt="The list searched by a registration typed without spaces" loading="lazy"></figure>
+      <p>Click <span class="ui">+ Add filter</span> to narrow the list by <span class="ui">Branch</span>,
+        <span class="ui">Technician</span> or <span class="ui">Job Status</span>. <span class="ui">Clear</span> removes them all.</p>
+
+      <h2 id="assigned-to-me">Assigned to me</h2>
+      <p><span class="ui">Assigned to me</span>, beside the search box, shows only the job cards whose
+        <span class="ui">Assigned Technician</span> is you; click it again to show everyone's. It appears only when your
+        login is linked to your employee record (an administrator does this under User Admin → Users).</p>
+      <figure><img src="img/21-assigned-to-me.png" alt="The list filtered to the signed-in technician's job cards" loading="lazy"></figure>
+
+      <h2 id="open">Opening a job card</h2>
+      <p>Click <span class="ui">Create</span> for a new job card. To open one, use its row's <span class="ui">⋮</span>
+        menu (clicking the row itself does nothing):</p>
+      <table>
+        <tr><th>Action</th><th>When it is offered</th></tr>
+        <tr><td><span class="ui">View</span></td><td>Always: opens the job card read-only. Print and Post floor details are here.</td></tr>
+        <tr><td><span class="ui">Edit</span></td><td>Until the job card is delivered, with the Edit right</td></tr>
+        <tr><td><span class="ui">Delete</span></td><td>Drafts only, with the Delete right</td></tr>
+      </table>
+      <p>A job card opened with View shows an <span class="ui">Edit</span> button at the top when you are allowed to edit
+        it, so you can switch without going back to the list.</p>
+
+      <h2 id="offices">Which offices you see</h2>
+      <p>Job cards belong to the <strong>office</strong> you are working in. Head and corporate offices see the job cards
+        of every branch; a province office sees its own and those of the offices directly under it; any other branch sees
+        its own. A job card can only be changed from its own office: switch office in the top bar to work on another
+        branch's job card.</p>
+
+      <p><span class="ui">Floor board</span>, at the top of the list, opens the phone screens: see
+        <a href="phone.html">On the phone: floor board</a>.</p>
+
+      <div id="pager"></div>
+    </main>
+    <aside class="toc" id="toc"></aside>
+  </div>
+</body>
+</html>

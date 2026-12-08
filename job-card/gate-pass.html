@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gate Pass · Job Card · BISage Guides</title>
+  <link rel="icon" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="menu-toggle" aria-label="Open the menu">&#9776;</button>
+    <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="BISage"> BISage <span>Guides</span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
+    <main>
+      <h1>Gate Pass</h1>
+      <p class="lead">Only where your company uses Gate Pass (Inventory → Gate Pass). Security raises a pass when a vehicle
+        comes in and another when it leaves; the job card ties the two together.</p>
+
+      <h2 id="flow">How it fits together</h2>
+      <ol class="steps">
+        <li>The vehicle arrives. Security raises a <strong>Gate Pass In</strong> with purpose
+          <em>Vehicle Inward - Service</em>.</li>
+        <li>The advisor links that pass to the job card.</li>
+        <li>The vehicle is repaired, billed and delivered.</li>
+        <li>Security raises a <strong>Gate Pass Out</strong> with purpose <em>Vehicle Outward - Delivery</em> that names the
+          job card, and records the exit.</li>
+      </ol>
+
+      <h2 id="link">Linking the Gate Pass In</h2>
+      <figure><img src="img/57-gate-pass-in.png" alt="The Gate Pass In field under Assignment and approval" loading="lazy"></figure>
+      <p>Once the job card is saved, <span class="ui">Gate Pass In</span> under <span class="ui">Assignment &amp; approval</span>
+        lists the open incoming gate passes of your office whose vehicle number matches the job card's registration (spaces,
+        hyphens and letter case do not matter). Passes already used by another job card are left out.</p>
+      <ul>
+        <li>Pick one and it is linked at once; clear it to unlink.</li>
+        <li>Linking is optional and never stops Submit.</li>
+        <li>A cancelled job card gives its gate pass back. A cancelled or closed job card cannot change its link.</li>
+        <li>Listing passes needs the <strong>Gate Pass View</strong> right.</li>
+      </ul>
+
+      <h2 id="deliver">At delivery</h2>
+      <p>In the <span class="ui">Deliver</span> dialog, <span class="ui">Gate entry no.</span> lists this vehicle's open Gate
+        Pass In numbers and starts with the linked one. You can still type another number.</p>
+
+      <h2 id="exit">Letting the vehicle out</h2>
+      <p>On a Gate Pass Out that names a job card, <span class="ui">Record exit</span> is refused until the job card is
+        <strong>delivered</strong> and <strong>billed</strong> (a job card with nothing for the customer to pay counts as
+        billed), for example:</p>
+      <div class="callout warn">"Job card JC-… has not been delivered yet. The vehicle can leave once it is delivered."</div>
+
+      <div id="pager"></div>
+    </main>
+    <aside class="toc" id="toc"></aside>
+  </div>
+</body>
+</html>

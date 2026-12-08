@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Walkthrough: one vehicle's visit · Job Card · BISage Guides</title>
+  <link rel="icon" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="menu-toggle" aria-label="Open the menu">&#9776;</button>
+    <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="BISage"> BISage <span>Guides</span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
+    <main>
+      <h1>Walkthrough: one vehicle's visit</h1>
+      <p class="lead">A customer brings in a Honda Shine 125 motorcycle for its regular service and says the rear brake
+        is weak. This page follows that visit from the counter to closing the job card, one step at a time.</p>
+
+      <div class="callout">
+        <span class="title">Who does each step</span>
+        Each step is labelled with the role that usually does it, for example <span class="role">Service advisor</span>.
+        In a small workshop one person may do several of them; what you can do depends on your
+        <a href="permissions.html">permissions</a>.
+      </div>
+
+      <div class="flow">
+        <span class="stage">Draft</span><span class="arrow">→</span><span class="stage">Submitted</span><span class="arrow">→</span>
+        <span class="stage">Assigned</span><span class="arrow">→</span><span class="stage">In Progress</span><span class="arrow">→</span>
+        <span class="stage">QC Pending</span><span class="arrow">→</span><span class="stage">Ready for Delivery</span><span class="arrow">→</span>
+        <span class="stage">Delivered</span><span class="arrow">→</span><span class="stage">Closed</span>
+      </div>
+
+      <!-- ===================================================== 1 -->
+      <h2 id="receive">1. Receive the vehicle</h2>
+      <span class="role">Service advisor</span>
+      <ol class="steps">
+        <li>Open <span class="ui">Job Card → Job Card</span> and click <span class="ui">Create</span>. The
+          <span class="ui">New Job Card</span> form opens.
+          <figure><img src="img/02-new-form.png" alt="An empty New Job Card form" loading="lazy">
+            <figcaption>A new job card. Required fields are marked with a red *.</figcaption></figure>
+        </li>
+        <li>Under <span class="ui">Job details</span>, check the <span class="ui">Received Date / Time</span> (it starts
+          at now) and pick the <span class="ui">Service Type</span>, here <em>Periodic Service</em>.
+          <span class="ui">Priority</span> is optional.</li>
+        <li>Under <span class="ui">Vehicle</span>, type the <span class="ui">VIN / Chassis No.</span> and press Enter.
+          BISage looks it up:
+          <ul>
+            <li>a vehicle <strong>on file</strong> fills in its details and owner and locks them;</li>
+            <li>a vehicle <strong>not on file</strong> is added when you save. Fill in <span class="ui">Vehicle Category</span>,
+              <span class="ui">Powertrain Family</span>, <span class="ui">Brand / Model</span> and
+              <span class="ui">Odometer / Hours</span>.</li>
+          </ul>
+          Type the <span class="ui">Registration / Asset No.</span> if the vehicle has one, and the
+          <span class="ui">Purchase Date</span> if you know it.
+          <figure><img src="img/03-vehicle.png" alt="The Vehicle section filled in for a new motorcycle" loading="lazy">
+            <figcaption>A vehicle that is not on file yet: the note says it will be added when the job card is saved.</figcaption></figure>
+        </li>
+        <li>Back under <span class="ui">Job details</span>, <span class="ui">Service Visit</span> has filled itself in
+          from the service schedule (here <em>Third — repeat 1</em>, worked out from the purchase date and the odometer),
+          and <span class="ui">Duration</span> shows how long the customer has owned the vehicle.
+          <figure><img src="img/02b-job-details.png" alt="Job details with Service Visit filled in" loading="lazy"></figure>
+        </li>
+        <li>Under <span class="ui">Customer</span>, type a few letters of the customer's name and pick them. Their mobile
+          number appears in <span class="ui">Contact</span>. Pick how they like to be contacted.
+          <figure><img src="img/04-customer.png" alt="The Customer section with a customer picked" loading="lazy"></figure>
+        </li>
+        <li>Under <span class="ui">Powertrain</span>, pick the <span class="ui">Primary Fuel</span> (and anything else that applies).</li>
+        <li>Under <span class="ui">Complaint &amp; condition</span>, write the <span class="ui">Customer Complaint</span>
+          in the customer's words, plus the vehicle's condition and what was handed over with it.
+          <figure><img src="img/05-complaint.png" alt="Complaint, condition and accessories filled in" loading="lazy"></figure>
+        </li>
+        <li>Under <span class="ui">Assignment &amp; approval</span>, pick yourself as <span class="ui">Service Advisor</span>
+          and set the <span class="ui">Promised Delivery</span> date.</li>
+        <li>Click <span class="ui">Save as Draft</span>. The job card gets its number.
+          <figure><img src="img/06-draft-saved.png" alt="The saved draft with its job card number" loading="lazy">
+            <figcaption>Saved as a draft: the number, customer and registration show under the title.</figcaption></figure>
+        </li>
+      </ol>
+
+      <!-- ===================================================== 2 -->
+      <h2 id="powertrain">2. Record the powertrain details</h2>
+      <span class="role">Service advisor</span>
+      <p>The <span class="ui">Powertrain details</span> section only appears once the job card is saved, and it asks only
+        what applies to this kind of vehicle. <span class="ui">Engine / Motor Number</span> is needed before the job card
+        can be submitted.</p>
+      <figure><img src="img/07-powertrain-empty.png" alt="The Powertrain details section, empty, with a warning" loading="lazy">
+        <figcaption>Until the engine number is saved, a warning reminds you it is needed to submit.</figcaption></figure>
+      <ol class="steps">
+        <li>Fill in the <span class="ui">Engine / Motor Number</span> and any other details you have.</li>
+        <li>Click <span class="ui">Save powertrain details</span>. This section saves on its own button, not with the job card's Save.</li>
+      </ol>
+      <figure><img src="img/08-powertrain-saved.png" alt="The Powertrain details section filled in and saved" loading="lazy"></figure>
+
+      <!-- ===================================================== 3 -->
+      <h2 id="inspect">3. Inspect the vehicle</h2>
+      <span class="role">Service advisor or technician</span>
+      <p>The <span class="ui">Diagnostics &amp; inspection</span> checklist lists the checks set up for this kind of vehicle.
+        Checks with a red * are mandatory: they must be answered before work can start.</p>
+      <figure><img src="img/09-diagnostics-empty.png" alt="The diagnostics checklist before it is filled in" loading="lazy"></figure>
+      <ol class="steps">
+        <li>Pick who did the inspection in <span class="ui">Checked by</span>. It fills every row.</li>
+        <li>For each check pick <span class="ui">Pass</span>, <span class="ui">Attention</span> or <span class="ui">N/A</span>.
+          For a check that takes a reading, type the reading and the result is worked out for you.</li>
+        <li>Add <span class="ui">Remarks</span> where something needs explaining, here the worn rear brake shoes.</li>
+        <li>Click <span class="ui">Save diagnostics</span>.</li>
+      </ol>
+      <figure><img src="img/10-diagnostics-saved.png" alt="The diagnostics checklist answered and saved" loading="lazy">
+        <figcaption>The counts at the top and the <em>Needs attention</em> list below help you write the Diagnosed Cause.</figcaption></figure>
+      <p>Then write the <span class="ui">Diagnosed Cause</span> under <span class="ui">Complaint &amp; condition</span>.</p>
+
+      <!-- ===================================================== 4 -->
+      <h2 id="estimate">4. Build the estimate</h2>
+      <span class="role">Service advisor</span>
+      <p>The estimate is the list of parts and labour the job needs, in <span class="ui">Parts, labour &amp; charges</span>.</p>
+      <ol class="steps">
+        <li>Click <span class="ui">Add line</span>.</li>
+        <li>Pick the <span class="ui">Type</span> (<em>Labour</em>, <em>Part</em> or <em>Consumable</em>) and search for the
+          <span class="ui">Product</span>. The <span class="ui">Rate</span> fills in from the product's price.</li>
+        <li>Check the <span class="ui">Quantity</span>, any <span class="ui">Discount</span>, and <span class="ui">Who pays</span>.</li>
+        <li>Click <span class="ui">Add line</span>. Repeat for each part and job.
+          <figure><img src="img/11-add-line-dialog.png" alt="The Add line dialog for a labour line" loading="lazy">
+            <figcaption>The preview at the bottom shows the amount with VAT.</figcaption></figure>
+        </li>
+      </ol>
+      <p>In this visit the estimate has the periodic service, engine oil, an air filter and rear brake shoes. The wash is
+        free of charge, so its <span class="ui">Who pays</span> is <em>Goodwill</em>. The chain sprocket kit is advised for
+        next time, so <span class="ui">Do it now</span> is unticked and it counts in no total.</p>
+      <figure><img src="img/12-estimate-waiting.png" alt="The estimate with six lines, waiting for the customer" loading="lazy">
+        <figcaption>The estimate waits for the customer's answer. Only lines the customer pays for are in the Estimate total.</figcaption></figure>
+
+      <!-- ===================================================== 5 -->
+      <h2 id="customer-answer">5. Get the customer's answer</h2>
+      <span class="role">Service advisor</span>
+      <p>Work cannot start until the customer approves the estimate.</p>
+      <ol class="steps">
+        <li>Show or send the estimate to the customer.</li>
+        <li>Type a proof note if you have one, for example <em>WhatsApp 16:05</em>.</li>
+        <li>Click <span class="ui">Customer approved</span> (or <span class="ui">Customer declined</span>).</li>
+      </ol>
+      <figure><img src="img/13-estimate-approved.png" alt="The estimate marked Approved with the proof note" loading="lazy"></figure>
+      <div class="callout warn">
+        <span class="title">The answer can be reset</span>
+        If you later change something the customer pays for (add or remove a line, change a quantity or price), the
+        estimate goes back to <em>Waiting for customer</em> and needs a new answer.
+      </div>
+
+      <!-- ===================================================== 6 -->
+      <h2 id="submit">6. Submit the job card</h2>
+      <span class="role">Service advisor</span>
+      <p>Click <span class="ui">Submit</span> at the bottom of the form. The job card moves to <strong>Submitted</strong>
+        and waits for a supervisor.</p>
+      <figure><img src="img/14-submitted.png" alt="The job card at Submitted" loading="lazy"></figure>
+      <div class="callout">
+        <span class="title">No approval step?</span>
+        If your company has switched off approval for job cards, the button reads <span class="ui">Submit &amp; Assign</span>
+        and the job card goes straight to <strong>Assigned</strong>. Pick the <span class="ui">Assigned Technician</span> first.
+      </div>
+
+      <!-- ===================================================== 7 -->
+      <h2 id="approve">7. Approve and assign a technician</h2>
+      <span class="role">Supervisor</span>
+      <ol class="steps">
+        <li>Find the job card in the list and open it with <span class="ui">⋮ → Edit</span>. The search box finds a
+          registration however it is spaced: <em>LU5PA2286</em> finds <em>LU 5 PA 2286</em>.
+          <figure><img src="img/15-list-search.png" alt="The list searched by registration number" loading="lazy"></figure>
+        </li>
+        <li>Under <span class="ui">Assignment &amp; approval</span>, pick the <span class="ui">Assigned Technician</span>
+          and click <span class="ui">Save</span>. Technicians certified for high-voltage work are tagged <em>HV</em>.
+          <figure><img src="img/17-assign-technician.png" alt="Assignment and approval with a technician picked" loading="lazy"></figure>
+        </li>
+        <li>Click <span class="ui">Approve</span> at the top. (Or <span class="ui">Reject</span> with a reason, which sends
+          it back to Draft for the advisor to correct.)
+          <figure><img src="img/18-approve-buttons.png" alt="Approve and Reject buttons at the top of a submitted job card" loading="lazy"></figure>
+        </li>
+      </ol>
+      <p>The job card is now <strong>Assigned</strong>. Every step so far is listed in <span class="ui">Approval history</span>
+        at the bottom of the form.</p>
+      <figure><img src="img/19-approval-history.png" alt="Approval history listing customer approval, submit and approve" loading="lazy"></figure>
+      <div class="callout">
+        <span class="title">Someone else must approve</span>
+        The person who submitted a job card cannot approve or reject it.
+      </div>
+
+      <!-- ===================================================== 8 -->
+      <h2 id="work">8. Do the work</h2>
+      <span class="role">Technician</span>
+      <ol class="steps">
+        <li>In the list, click <span class="ui">Assigned to me</span> to see only your own job cards, and open this one with
+          <span class="ui">⋮ → Edit</span>.
+          <figure><img src="img/21-assigned-to-me.png" alt="The list showing only the technician's own job cards" loading="lazy"></figure>
+        </li>
+        <li>While the job card is Assigned, the estimate shows a <span class="ui">Before work starts</span> box: the
+          customer's approval and the mandatory checks must both be ticked.
+          <figure><img src="img/20-before-work.png" alt="The estimate panel with the Before work starts box" loading="lazy"></figure>
+        </li>
+        <li>Click <span class="ui">Start Work</span>. The job card moves to <strong>In Progress</strong>.
+          <figure><img src="img/22-in-progress.png" alt="The job card at In Progress with its stage buttons" loading="lazy"></figure>
+        </li>
+        <li>If you have to wait for a part, click <span class="ui">Waiting for Parts</span>; when it arrives, click
+          <span class="ui">Parts Arrived</span> to carry on.
+          <figure><img src="img/23-awaiting-parts.png" alt="The job card at Awaiting Parts" loading="lazy"></figure>
+        </li>
+        <li>Write what you did in <span class="ui">Correction Performed</span>, set each part's
+          <span class="ui">Part status</span> to <em>Installed</em>, and click <span class="ui">Save</span>.</li>
+        <li>Click <span class="ui">Send to QC</span>. The job card moves to <strong>QC Pending</strong>.</li>
+      </ol>
+
+      <!-- ===================================================== 9 -->
+      <h2 id="qc">9. Check the work (QC)</h2>
+      <span class="role">Supervisor</span>
+      <p>The <span class="ui">QC checklist</span> appears at QC Pending. Checks tagged <em>Blocks delivery</em> must be
+        <em>Pass</em> or <em>N/A</em> before the vehicle can go.</p>
+      <figure><img src="img/24-qc-empty.png" alt="The QC checklist before it is filled in, delivery blocked" loading="lazy"></figure>
+      <ol class="steps">
+        <li>Answer each check: <span class="ui">Pass</span>, <span class="ui">Fail</span> or <span class="ui">N/A</span>.
+          Add <span class="ui">Evidence</span> where useful, for example <em>Road test 3 km</em>.</li>
+        <li>Pick yourself in <span class="ui">QC by (all answered checks)</span>.</li>
+        <li>Click <span class="ui">Save QC</span>. The banner turns to <em>Cleared for delivery</em>.
+          <figure><img src="img/25-qc-saved.png" alt="The QC checklist answered, cleared for delivery" loading="lazy"></figure>
+        </li>
+        <li>Click <span class="ui">QC Passed</span> at the top. The job card is now <strong>Ready for Delivery</strong>.
+          <figure><img src="img/26-ready-for-delivery.png" alt="The job card at Ready for Delivery" loading="lazy"></figure>
+        </li>
+      </ol>
+      <p>If a check fails, click <span class="ui">Back to Work</span> instead: the job card returns to In Progress and only
+        the failed checks are cleared for the next round.</p>
+
+      <!-- ===================================================== 10 -->
+      <h2 id="bill">10. Bill it through POS</h2>
+      <span class="role">Cashier</span>
+      <ol class="steps">
+        <li>Open the job card with <span class="ui">⋮ → View</span>. In the <span class="ui">Billing &amp; delivery</span>
+          panel, click <span class="ui">Send to POS</span>.
+          <figure><img src="img/27-billing-panel.png" alt="The Billing and delivery panel with Send to POS" loading="lazy"></figure>
+        </li>
+        <li>POS opens with the customer and the lines the customer pays for, under a job card banner. Items, quantities,
+          prices and the customer cannot be changed here.
+          <figure><img src="img/28-pos-job-card.png" alt="POS billing a job card, with the job card banner" loading="lazy"></figure>
+        </li>
+        <li>Pick the payment and click <span class="ui">Submit</span>. The invoice number is shown.
+          <figure><img src="img/29-pos-saved.png" alt="POS after saving, showing the invoice number and Back to Job Card" loading="lazy"></figure>
+        </li>
+        <li>Click <span class="ui">Back to Job Card</span>. The panel shows <em>Billed</em>, the invoice number and whether it is paid.
+          <figure><img src="img/30-billed.png" alt="The Billing and delivery panel after billing, marked Paid" loading="lazy">
+            <figcaption>The goodwill wash is listed under <em>Not charged to the customer</em>.</figcaption></figure>
+        </li>
+      </ol>
+      <div class="callout tip">
+        <span class="title">Print the job card</span>
+        Anyone with the Download right can click <span class="ui">Print</span> at the top of a job card open with View.
+        See <a href="printing.html">Printing and paper floor entry</a>.
+      </div>
+
+      <!-- ===================================================== 11 -->
+      <h2 id="deliver">11. Hand the vehicle back</h2>
+      <span class="role">Service advisor</span>
+      <ol class="steps">
+        <li>Open the job card with <span class="ui">⋮ → Edit</span> and click <span class="ui">Deliver</span> in the
+          <span class="ui">Billing &amp; delivery</span> panel.</li>
+        <li>Check <span class="ui">Received by</span> (it starts with the customer's name). Add a
+          <span class="ui">Gate entry no.</span> if you use gate passes, and a <span class="ui">Customer note</span>.</li>
+        <li>Check the <span class="ui">Next service date</span> and <span class="ui">Next service reading</span>, which
+          are prefilled from the service schedule.
+          <figure><img src="img/33-deliver-dialog.png" alt="The Deliver vehicle dialog" loading="lazy"></figure>
+        </li>
+        <li>Click <span class="ui">Deliver</span>. The job card is now <strong>Delivered</strong> and opens read-only.
+          <figure><img src="img/34-delivered.png" alt="The Billing and delivery panel with the delivery details" loading="lazy"></figure>
+        </li>
+      </ol>
+
+      <!-- ===================================================== 12 -->
+      <h2 id="close">12. Close the job card</h2>
+      <span class="role">Service advisor</span>
+      <p>When everything is settled, click <span class="ui">Close Job</span> at the top and confirm with
+        <span class="ui">Yes</span>. A closed job card can no longer be changed.</p>
+      <figure><img src="img/36-close-confirm.png" alt="The Close Job Card confirmation" loading="lazy"></figure>
+
+      <div class="callout tip">
+        <span class="title">What next</span>
+        Every stage, including Hold, Cancel and the QC loops, is in <a href="stages.html">Stages and moves</a>.
+        Each part of the form is explained in <a href="form.html">The job card form</a>.
+      </div>
+
+      <div id="pager"></div>
+    </main>
+    <aside class="toc" id="toc"></aside>
+  </div>
+</body>
+</html>

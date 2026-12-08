@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Master Lists · Job Card · BISage Guides</title>
+  <link rel="icon" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="menu-toggle" aria-label="Open the menu">&#9776;</button>
+    <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="BISage"> BISage <span>Guides</span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
+    <main>
+      <h1>Master Lists</h1>
+      <p class="lead">The choices offered in the job card's dropdowns. Rename a value, add one, or switch one off to stop
+        offering it. Left sidebar → <span class="ui">Job Card → Settings → Master Lists</span>.</p>
+
+      <figure><img src="img/50-master-lists.png" alt="Master Lists with Vehicle Category selected" loading="lazy"></figure>
+
+      <h2 id="lists">The lists</h2>
+      <table>
+        <tr><th>List</th><th>Used on the job card for</th></tr>
+        <tr><td>Vehicle Category</td><td>The kind of vehicle</td></tr>
+        <tr><td>Powertrain Family</td><td>ICE/Fuel, BEV, HEV, PHEV, REEV, FCEV</td></tr>
+        <tr><td>Fuel Type</td><td>Primary Fuel and Secondary Fuel</td></tr>
+        <tr><td>Engine Cycle, Ignition, Induction, Fuel Delivery</td><td>The Powertrain section</td></tr>
+        <tr><td>Battery Chemistry, Charging Connector, Voltage Class</td><td>Powertrain details of electric and hybrid vehicles</td></tr>
+        <tr><td>Service Type</td><td>Why the vehicle came in</td></tr>
+        <tr><td>Warranty Type</td><td>Warranty &amp; insurance</td></tr>
+        <tr><td>Priority</td><td>Job details</td></tr>
+        <tr><td>Preferred Communication Mode</td><td>How to contact the customer</td></tr>
+        <tr><td>Technician Qualification</td><td>Required Qualification, and the technicians' qualifications</td></tr>
+      </table>
+      <p>Nothing is ever deleted. A value you no longer use is <strong>switched off</strong>: it stops being offered on new
+        job cards, and job cards that already use it keep showing it.</p>
+
+      <h2 id="add">How to add a value</h2>
+      <ol class="steps">
+        <li>Pick the list on the left.</li>
+        <li>Click <span class="ui">Add Value</span>.</li>
+        <li>Enter the <span class="ui">Name</span> (up to 120 characters; no two values in a list may share a name).</li>
+        <li>Leave <span class="ui">Offered in the job card form</span> on, and click <span class="ui">Save</span>.</li>
+      </ol>
+      <p>Its <span class="ui">Code</span> is made from the name and never changes.</p>
+
+      <h2 id="rename">Rename or switch off</h2>
+      <p>Click the pencil to change the <span class="ui">Name</span>; job cards that use the value show the new name. Switch
+        the <span class="ui">Offered</span> toggle off to stop offering it, and on again to bring it back.</p>
+
+      <h2 id="fixed">Lists with special rules</h2>
+      <ul>
+        <li><strong>Vehicle Category</strong> and <strong>Powertrain Family</strong> show the vehicle types your company has. New ones come with your plan, so there is no Add Value. One used by an open job card cannot be switched off.</li>
+        <li><strong>Voltage Class</strong> follows the ISO 6469-3 standard, so there is no Add Value, and the last switched-on class cannot be switched off. Battery Chemistry and Charging Connector also keep at least one value on.</li>
+      </ul>
+
+      <h2 id="fuel">Fuel Type: Used as</h2>
+      <figure><img src="img/51-master-fuel-type.png" alt="The Fuel Type list" loading="lazy"></figure>
+      <p>Each fuel has a <strong>Used as</strong> role: <em>Primary fuel only</em>, <em>Secondary energy only</em> (for
+        example Electricity) or <em>Primary or secondary</em>. It is picked when the fuel is added and cannot be changed. To
+        correct it, rename the old fuel (for example "LPG (old)"), switch it off, and add the fuel again with the right role.</p>
+
+      <h2 id="qualification">Technician Qualification</h2>
+      <figure><img src="img/52-master-qualification.png" alt="The Technician Qualification list with HV certification" loading="lazy"></figure>
+      <p>A qualification can be marked <strong>Requires high-voltage certification</strong>; the
+        <span class="ui">HV certification</span> column shows <em>Required</em>. A technician holding one of these can be
+        assigned to a high-voltage vehicle. At least one switched-on qualification must stay marked. Who holds which
+        qualification is recorded in <a href="setting.html#technicians">Job Card Setting → Technicians</a>.</p>
+
+      <div id="pager"></div>
+    </main>
+    <aside class="toc" id="toc"></aside>
+  </div>
+</body>
+</html>

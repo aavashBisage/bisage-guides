@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Troubleshooting · Job Card · BISage Guides</title>
+  <link rel="icon" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="menu-toggle" aria-label="Open the menu">&#9776;</button>
+    <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="BISage"> BISage <span>Guides</span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
+    <main>
+      <h1>Troubleshooting</h1>
+      <p class="lead">What a message means, and what to do.</p>
+
+      <h2 id="saving">Saving and submitting</h2>
+      <h3>"Fill in the powertrain details before submitting: Engine / Motor Number."</h3>
+      <p>Fill in Engine / Motor Number under Powertrain details, click <span class="ui">Save powertrain details</span>, then submit.</p>
+      <h3>"VIN / chassis number is required." or "…must have at least 5 letters or digits."</h3>
+      <p>Every job card needs the vehicle's full VIN. A stand-in such as "NA" or "0" cannot tell two vehicles apart.</p>
+      <h3>"This VIN / chassis number is already on file for another vehicle."</h3>
+      <p>Another vehicle has that VIN. Check it against the vehicle; search the list by the VIN to find that vehicle's job cards.</p>
+      <h3>"Registration … is already on file for another vehicle (VIN …)."</h3>
+      <p>The plate belongs to another vehicle. Check the VIN, or clear the registration.</p>
+      <h3>The form says "Saving will change that vehicle's registration".</h3>
+      <p>The VIN belongs to a vehicle on file with another plate. Saving replaces its plate. If this is a different vehicle, do not save: start a new job card with that vehicle's own VIN.</p>
+      <h3>"… is already recorded for vehicle …" when saving a powertrain number</h3>
+      <p>Another vehicle's job card has that engine or battery number. Check the number.</p>
+      <h3>"This job card is being changed by someone else right now. Please try again."</h3>
+      <p>Two people saved at the same moment. Wait a moment and save again.</p>
+
+      <h2 id="approval">Approval and assignment</h2>
+      <h3>I can't approve a job card.</h3>
+      <p>You need the Approve right, the job card needs an Assigned Technician, and you cannot approve a job card you submitted yourself.</p>
+      <h3>"This is a high-voltage vehicle …, and … holds no high-voltage qualification."</h3>
+      <p>Pick a technician tagged <em>HV</em>, or record their certification in <a href="setting.html#technicians">Job Card Setting → Technicians</a>. If the Voltage Class is wrong, correct it under Powertrain details.</p>
+      <h3>"This job card requires …, and … does not hold it."</h3>
+      <p>Pick a technician who holds the Required Qualification, clear the Required Qualification, or record the qualification.</p>
+      <h3>"The assigned technician is no longer an employee."</h3>
+      <p>The technician was removed in Human Resource. Pick another technician.</p>
+
+      <h2 id="moves">Stage moves</h2>
+      <h3>Start Work is refused.</h3>
+      <p>The customer has not approved the estimate, or a mandatory diagnostic check is not answered and saved. The <em>Before work starts</em> box on the estimate shows which.</p>
+      <h3>QC Passed is refused.</h3>
+      <p>A check tagged <em>Blocks delivery</em> is not Pass or N/A, a mandatory check is unanswered, or QC has unsaved answers. Read the banner on the QC checklist.</p>
+      <h3>QC Passed or Send to POS says "The floor details have not been posted yet."</h3>
+      <p>Floor entry is on Paper. Key in the supervisor's sheet, then click <span class="ui">Post floor details</span> (View mode). After a reject, Back to Work or Re-check QC, post them again.</p>
+      <h3>Deliver is greyed out or missing.</h3>
+      <p>Greyed out: the job card is not billed, QC has not passed, or the customer's answer is not Approved (for example after a customer line was added). Missing: the job card was opened with View (click <span class="ui">Edit</span>), you lack the Edit right, or it belongs to another office.</p>
+
+      <h2 id="screens">Missing buttons</h2>
+      <h3>There is no Print button.</h3>
+      <p>You need the Download right and the job card open with View. A draft cannot be printed, and a submitted one only on Paper floor entry.</p>
+      <h3>There is no Post floor details button.</h3>
+      <p>It shows only on Paper floor entry, in View mode, from Submitted to Ready for Delivery, on your own office's job card, with the Edit right, and only until posted.</p>
+      <h3>"Assigned to me" is missing.</h3>
+      <p>Your login is not linked to an employee. An administrator links it under User Admin → Users.</p>
+      <h3>There is no camera button, or Add photo is missing.</h3>
+      <p>Photos are locked: diagnostics and arrival photos once Delivered, Closed or Cancelled; QC photos outside QC Pending. Photos are also read-only in View mode, without Edit, and on another office's job card.</p>
+
+      <h2 id="lookups">Look-ups</h2>
+      <h3>Nothing was filled from Stock Records.</h3>
+      <p>The VIN is not in the stock field set in <a href="setting.html#stock-link">Stock link</a>, more than one stock unit has it, you lack Stock Record View, or the vehicle is already on file.</p>
+      <h3>The Gate Pass In list is empty.</h3>
+      <p>No open incoming gate pass of your office has this registration, another job card already uses it, or you lack Gate Pass View.</p>
+      <h3>"A check can hold up to 5 photos." / "…up to 20 photos in this area."</h3>
+      <p>Remove a photo you no longer need, then add the new one.</p>
+
+      <div id="pager"></div>
+    </main>
+    <aside class="toc" id="toc"></aside>
+  </div>
+</body>
+</html>
