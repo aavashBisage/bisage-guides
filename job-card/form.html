@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The job card form · Job Card · BISage Guides</title>
+  <link rel="icon" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="menu-toggle" aria-label="Open the menu">&#9776;</button>
+    <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="BISage"> BISage <span>Guides</span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
+    <main>
+      <h1>The job card form</h1>
+      <p class="lead">Every section of the job card, top to bottom. Some sections appear only once the job card is saved
+        or reaches a certain stage.</p>
+
+      <div class="callout">
+        <span class="title">Sections that save on their own</span>
+        <span class="ui">Powertrain details</span>, <span class="ui">Diagnostics &amp; inspection</span>,
+        <span class="ui">QC checklist</span> and each estimate line save with their own button, not with the job card's
+        <span class="ui">Save</span>. Leaving the page with unsaved changes anywhere asks you to confirm.
+      </div>
+
+      <h2 id="job-details">Job details</h2>
+      <figure><img src="img/02b-job-details.png" alt="The Job details section" loading="lazy"></figure>
+      <table>
+        <tr><th>Field</th><th>What to know</th></tr>
+        <tr><td><span class="ui">Received Date / Time</span></td><td>Starts at now. It must stay in the fiscal year of the job card's number; changing it later works out every line's tax again and resets the customer's answer.</td></tr>
+        <tr><td><span class="ui">Branch</span></td><td>The office you are working in. Read-only.</td></tr>
+        <tr><td><span class="ui">Service Type</span></td><td>Why the vehicle came in. Required.</td></tr>
+        <tr><td><span class="ui">Service Visit</span></td><td>Filled in from the service schedule: the highest visit the vehicle has reached, by days since purchase <em>or</em> by its odometer / hours, whichever comes first. Nothing is filled if an earlier job card already records that visit. You can change or clear it.</td></tr>
+        <tr><td><span class="ui">Duration</span></td><td>How many days the vehicle had been owned on the received date.</td></tr>
+        <tr><td><span class="ui">Priority</span></td><td>Optional.</td></tr>
+      </table>
+
+      <h2 id="vehicle">Vehicle</h2>
+      <figure><img src="img/03-vehicle.png" alt="The Vehicle section" loading="lazy"></figure>
+      <p>Each vehicle is saved once, by its <strong>VIN / Chassis No.</strong>, and two vehicles cannot share a VIN.
+        Type it and press Enter, click its search button, or move to the next field. Letter case, spaces and hyphens do
+        not matter. A VIN needs at least 5 letters or digits, so a stand-in such as "NA" or "0" is refused.</p>
+      <table>
+        <tr><th>What the lookup finds</th><th>What happens</th></tr>
+        <tr><td>A vehicle on file</td><td>Its category, powertrain, model and VIN are filled in and locked, the owner becomes the customer if you have not picked one, and the last service is shown.</td></tr>
+        <tr><td>Not on file, but in Stock Records</td><td>The empty vehicle fields are filled from the stock unit with that VIN, for example a vehicle your company sold. A note says what was filled; check it before saving.</td></tr>
+        <tr><td>Not on file</td><td>A new vehicle is added when the job card is saved. Fill in Vehicle Category, Powertrain Family, Brand / Model and Odometer / Hours.</td></tr>
+        <tr><td>On file under another owner</td><td>A warning says the vehicle will move to the customer you pick. Its service history stays with the vehicle.</td></tr>
+      </table>
+      <p>The <span class="ui">Registration / Asset No.</span> is optional, because a new vehicle may not be plated yet. Its
+        search button also finds a vehicle on file by its plate, however it is spaced. <span class="ui">Purchase Date</span>
+        belongs to the vehicle: once a vehicle has one, it is locked. <span class="ui">Fuel / SOC at Arrival</span> is free
+        text, for example "Fuel 45%; SOC 32%".</p>
+      <p>The customer, the vehicle and its VIN are locked once the job card is submitted.</p>
+
+      <h2 id="customer">Customer</h2>
+      <figure><img src="img/04-customer.png" alt="The Customer section" loading="lazy"></figure>
+      <p>Type to search and pick the <span class="ui">Customer</span>. <span class="ui">Contact</span> shows their mobile
+        number (it cannot be typed). Pick a <span class="ui">Preferred Communication Mode</span> if they have one.</p>
+
+      <h2 id="powertrain">Powertrain and Powertrain details</h2>
+      <p><span class="ui">Powertrain</span> holds the dropdowns <span class="ui">Primary Fuel</span>,
+        <span class="ui">Secondary Fuel</span>, <span class="ui">Engine Cycle</span>, <span class="ui">Ignition Type</span>,
+        <span class="ui">Induction Type</span> and <span class="ui">Fuel Delivery</span>. All are optional.</p>
+      <figure><img src="img/04b-powertrain-basic.png" alt="The Powertrain section" loading="lazy"></figure>
+      <p><span class="ui">Powertrain details</span> records the vehicle's technical facts, and asks only the fields that
+        apply to its category and powertrain family (an electric car is asked about its battery; a petrol motorcycle is not).
+        It appears once the job card is saved, and saves with <span class="ui">Save powertrain details</span>.</p>
+      <figure><img src="img/08-powertrain-saved.png" alt="Powertrain details for a petrol motorcycle" loading="lazy"></figure>
+      <ul>
+        <li><strong>Required to submit:</strong> <span class="ui">Engine / Motor Number</span>, and for an electric, hybrid or fuel-cell vehicle its <span class="ui">Voltage Class</span>.</li>
+        <li><strong>From the last visit:</strong> a vehicle that has been in before gets its details copied from its earlier job cards, each marked with the job card it came from. Check they are still right. Readings that change every visit (SOC, battery health, operating hours) are not copied.</li>
+        <li><strong>One number, one vehicle:</strong> an engine, battery or fuel-cell number already recorded for another vehicle cannot be saved.</li>
+        <li><strong>High voltage:</strong> a <em>High (Class B1/B2)</em> voltage class means only a technician with high-voltage certification can be assigned.</li>
+      </ul>
+      <p>Which fields each vehicle is asked is set in <a href="setting.html#powertrain-fields">Job Card Setting → Powertrain fields</a>.</p>
+
+      <h2 id="warranty">Warranty &amp; insurance</h2>
+      <figure><img src="img/55-warranty.png" alt="The Warranty and insurance section" loading="lazy"></figure>
+      <p>Fill in the warranty and insurance references by hand, or let them fill from an <strong>approved</strong> warranty
+        recorded in CRM for this vehicle's VIN. BISage looks it up by itself when you enter the VIN, and
+        <span class="ui">Check CRM warranty</span> looks it up again whenever you click it. The automatic lookup never
+        replaces values you already have.</p>
+      <table>
+        <tr><th>Message</th><th>Meaning</th></tr>
+        <tr><td>Filled from CRM warranty …</td><td>Type, expiry and reference were filled in.</td></tr>
+        <tr><td>No CRM warranty for this VIN.</td><td>Nothing found; fill it in by hand if there is one.</td></tr>
+        <tr><td>Warranty lookup is not available</td><td>CRM could not be read; fill it in by hand.</td></tr>
+      </table>
+
+      <h2 id="complaint">Complaint &amp; condition</h2>
+      <figure><img src="img/05-complaint.png" alt="The Complaint and condition section" loading="lazy"></figure>
+      <p><span class="ui">Customer Complaint</span> is required. <span class="ui">Diagnosed Cause</span> is written after the
+        inspection, and <span class="ui">Correction Performed</span> after the work. <span class="ui">Vehicle Condition</span>
+        and <span class="ui">Accessories Received</span> record the state the vehicle arrived in.</p>
+
+      <h2 id="diagnostics">Diagnostics &amp; inspection</h2>
+      <figure><img src="img/10-diagnostics-saved.png" alt="The diagnostics checklist" loading="lazy"></figure>
+      <p>The inspection checklist, showing only the checks that apply to the vehicle. It starts once the job card is saved
+        and can be filled in at any stage until delivery.</p>
+      <ol class="steps">
+        <li>Pick <span class="ui">Checked by</span> to fill the technician on every row.</li>
+        <li>For a <strong>measured</strong> check (one with an allowed range), enter the <span class="ui">Reading</span>: the
+          result is <em>Pass</em> inside the range and <em>Attention</em> outside it. <span class="ui">Change</span> uses a
+          different range on this job card.</li>
+        <li>For a <strong>visual check</strong>, pick <em>Pass</em>, <em>Attention</em> or <em>N/A</em>.</li>
+        <li>Add a <span class="ui">Fault code</span> where the check allows one, and <span class="ui">Remarks</span>.</li>
+        <li>Click <span class="ui">Save diagnostics</span>.</li>
+      </ol>
+      <p>Checks with a red * must all be answered before work can start. <em>Needs attention</em> lists every Attention
+        check, to help write the Diagnosed Cause.</p>
+
+      <h2 id="photos">Photos</h2>
+      <figure><img src="img/56-photos.png" alt="The Photos section" loading="lazy"></figure>
+      <table>
+        <tr><th>Where</th><th>How many</th><th>Can be added or removed</th></tr>
+        <tr><td>A diagnostics check (the camera button on its row)</td><td>Up to 5 per check</td><td>Until Delivered, Closed or Cancelled</td></tr>
+        <tr><td>A QC check</td><td>Up to 5 per check</td><td>Only while QC Pending</td></tr>
+        <tr><td><span class="ui">Photos — arrival &amp; delivery</span></td><td>Up to 20 per job card</td><td>Until Delivered, Closed or Cancelled</td></tr>
+      </table>
+      <p>On a phone, <span class="ui">Add photo</span> opens the camera; on a computer, a file picker. Photos are made
+        smaller before they are sent. Click a thumbnail to enlarge it; <span class="ui">Remove photo</span> deletes it for
+        good. Photos are not printed. A photo opens for anyone who has its link, so do not share links outside the company.</p>
+
+      <h2 id="estimate">Parts, labour &amp; charges</h2>
+      <figure><img src="img/13-estimate-approved.png" alt="The estimate with the customer's answer" loading="lazy"></figure>
+      <p>The estimate: what the job needs and who pays. Click <span class="ui">Add line</span>, then:</p>
+      <table>
+        <tr><th>Field</th><th>What to know</th></tr>
+        <tr><td><span class="ui">Type</span></td><td><em>Labour</em>, <em>Part</em> or <em>Consumable</em>. Labour is a service product.</td></tr>
+        <tr><td><span class="ui">Product</span></td><td>Type to search.</td></tr>
+        <tr><td><span class="ui">Unit</span>, <span class="ui">Quantity</span>, <span class="ui">Rate</span>, <span class="ui">Discount</span></td><td>The rate fills from the product's price and can be changed.</td></tr>
+        <tr><td><span class="ui">Who pays</span></td><td><em>Customer</em>, <em>Warranty</em>, <em>Internal</em> or <em>Goodwill</em>. Only Customer lines are billed.</td></tr>
+        <tr><td><span class="ui">Part status</span></td><td>Not needed, Reserved, Ordered, Backordered, Received, Allocated or Installed. Also changeable straight from the table.</td></tr>
+        <tr><td><span class="ui">Do it now</span></td><td>Untick for work recommended for later: the line is kept but counts in no total.</td></tr>
+      </table>
+      <p>Tax is worked out for each line with the tax rules of the received date. The totals show what the
+        <strong>customer pays</strong> and what is <strong>not charged to the customer</strong>.</p>
+
+      <h3 id="customer-answer">The customer's answer</h3>
+      <p>Before work starts the customer must approve the estimate. Type a proof note if you have one ("WhatsApp 10:15") and
+        click <span class="ui">Customer approved</span> or <span class="ui">Customer declined</span>. The buttons stay greyed
+        out until the estimate has a line.</p>
+      <p>The estimate goes back to <em>Waiting for customer</em> only when <strong>what the customer pays</strong> changes:
+        a customer line that applies now is added or removed, or its product, unit, quantity, rate, discount, payer or
+        <span class="ui">Do it now</span> changes. Warranty, Internal, Goodwill or "later" lines, and part statuses, do not
+        reset it. Once the job card is billed, the buttons are gone.</p>
+
+      <h2 id="assignment">Assignment &amp; approval</h2>
+      <figure><img src="img/57-gate-pass-in.png" alt="The Assignment and approval section" loading="lazy"></figure>
+      <table>
+        <tr><th>Field</th><th>What to know</th></tr>
+        <tr><td><span class="ui">Service Advisor</span></td><td>Who received the vehicle.</td></tr>
+        <tr><td><span class="ui">Assigned Technician</span></td><td>Needed before approval. Technicians tagged <em>HV</em> hold a high-voltage qualification.</td></tr>
+        <tr><td><span class="ui">Required Qualification</span></td><td>Optional. If set, the technician must hold exactly this qualification.</td></tr>
+        <tr><td><span class="ui">Gate Pass In</span></td><td>Links the incoming gate pass, where your company uses Gate Pass. See <a href="gate-pass.html">Gate Pass</a>.</td></tr>
+        <tr><td><span class="ui">Promised Delivery</span></td><td>Cannot be before the received date.</td></tr>
+        <tr><td><span class="ui">Estimate Approval</span>, <span class="ui">Approval Ref.</span></td><td>The customer's answer and its proof note. Read-only here.</td></tr>
+      </table>
+
+      <h3 id="high-voltage">High-voltage vehicles</h3>
+      <p>A vehicle is high-voltage when its <span class="ui">Voltage Class</span> is <em>High (Class B1)</em> or
+        <em>High (Class B2)</em>; with no Voltage Class recorded, every BEV, HEV, PHEV, REEV and FCEV counts. Such a vehicle
+        can only be assigned to a technician with high-voltage certification. A draft can be saved with any technician, but
+        a warning says what is wrong, and approval is refused. Nobody can override it.</p>
+
+      <h2 id="terms">Terms &amp; conditions</h2>
+      <figure><img src="img/05c-terms.png" alt="The Terms and conditions section" loading="lazy"></figure>
+      <p>A new job card starts with your company's standard lines. Change them for this customer if needed. They are printed
+        on the job card.</p>
+
+      <h2 id="later-sections">Sections that appear later</h2>
+      <table>
+        <tr><th>Section</th><th>Appears</th><th>See</th></tr>
+        <tr><td><span class="ui">QC checklist</span></td><td>From QC Pending</td><td><a href="stages.html#qc">Stages → QC</a></td></tr>
+        <tr><td><span class="ui">Billing &amp; delivery</span></td><td>From Ready for Delivery</td><td><a href="stages.html#billing">Stages → Billing and delivery</a></td></tr>
+        <tr><td><span class="ui">Approval history</span></td><td>After the first submit</td><td>Lists every submit, approve, reject, cancel and customer answer, with who and when.</td></tr>
+      </table>
+
+      <div id="pager"></div>
+    </main>
+    <aside class="toc" id="toc"></aside>
+  </div>
+</body>
+</html>

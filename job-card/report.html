@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Card Report · Job Card · BISage Guides</title>
+  <link rel="icon" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="menu-toggle" aria-label="Open the menu">&#9776;</button>
+    <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="BISage"> BISage <span>Guides</span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
+    <main>
+      <h1>Job Card Report</h1>
+      <p class="lead">Every job card received in a period: when it came in, when it was promised and delivered, how late it
+        is, where it stands and what the customer pays. Left sidebar → <span class="ui">Job Card → Reports → Job Card Report</span>.</p>
+
+      <figure><img src="img/53-report.png" alt="The Job Card Report for the current month" loading="lazy"></figure>
+
+      <h2 id="columns">What the report shows</h2>
+      <p>One row is one job card, read live from the job cards themselves.</p>
+      <table>
+        <tr><th>Column</th><th>What it shows</th></tr>
+        <tr><td>Job Card No.</td><td>Click it to open the job card</td></tr>
+        <tr><td>Branch, Customer, Reg. No., Vehicle / Model</td><td>Who brought which vehicle, to which office</td></tr>
+        <tr><td>Vehicle Category, Powertrain, Primary Fuel</td><td>As picked on the job card</td></tr>
+        <tr><td>Received, Promised, Delivered</td><td>The key dates</td></tr>
+        <tr><td>Delay Days</td><td>Delivered: delivery date − promised date. Still open: today − promised date, marked <em>(open)</em>. Never below 0; empty when no date was promised or the job card was cancelled.</td></tr>
+        <tr><td>Warranty, Service Advisor, Technician, Status</td><td>As on the job card</td></tr>
+        <tr><td>Amount</td><td>What the customer pays, including VAT. Warranty, Internal and Goodwill lines are not counted.</td></tr>
+        <tr><td>Comments</td><td>How many notes the job card has and the latest one</td></tr>
+      </table>
+      <p>The boxes above the table count the job cards in the report (<strong>Job Cards</strong>, <strong>Delivered</strong>,
+        <strong>Late</strong>) and total the <strong>Amount</strong>. Use <span class="ui">Columns</span> to hide columns.</p>
+
+      <h2 id="filter">How to filter</h2>
+      <ol class="steps">
+        <li>Set the <span class="ui">Received</span> date range. It starts on the current month.</li>
+        <li>Click <span class="ui">+ Add filter</span> to narrow by Branch, Job Status, Vehicle Category, Powertrain, Primary Fuel, Warranty, Technician, Service Advisor or Vehicle / Model.</li>
+        <li>Type in the search box to find a job card number, registration, customer or model.</li>
+        <li>Click <span class="ui">Search</span>. <span class="ui">Clear</span> goes back to the current month.</li>
+      </ol>
+      <p>With no dates the report covers the last 12 months. Filters are kept in the page address, so a bookmarked link opens
+        the same view. At most 5,000 job cards are shown at a time.</p>
+
+      <h2 id="notes">How to read or add a note</h2>
+      <ol class="steps">
+        <li>Click the <span class="ui">Comments</span> cell of a job card. Its notes open, oldest first.</li>
+        <li>Type your note (up to 500 characters) and click <span class="ui">Add note</span>.</li>
+      </ol>
+      <figure><img src="img/54-report-notes.png" alt="The notes dialog of a job card" loading="lazy"></figure>
+      <p>A note cannot be edited or deleted: to correct one, add a new note. Adding needs the Job Card <strong>Edit</strong>
+        right and working in the job card's own office. Notes can be added at any stage, including Closed.</p>
+
+      <h2 id="export">Export and print</h2>
+      <p><span class="ui">Export</span> gives every row as filtered, in <strong>Excel</strong> or <strong>PDF</strong> (with the
+        period, filters and a Total row) or <strong>CSV</strong>. Only visible columns are exported, and dates are in your
+        company's calendar. It needs the Job Card Report <strong>Download</strong> right.
+        <span class="ui">Print</span> prints only the page of rows on screen; use Export → PDF for the whole report.</p>
+
+      <div id="pager"></div>
+    </main>
+    <aside class="toc" id="toc"></aside>
+  </div>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Card Setting · Job Card · BISage Guides</title>
+  <link rel="icon" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="menu-toggle" aria-label="Open the menu">&#9776;</button>
+    <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="BISage"> BISage <span>Guides</span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
+    <main>
+      <h1>Job Card Setting</h1>
+      <p class="lead">Decides what a job card asks about each kind of vehicle: which powertrain details, which diagnostic
+        and QC checks, and which service visit it is due for. Left sidebar → <span class="ui">Job Card → Settings → Job Card Setting</span>.</p>
+
+      <p>A vehicle is described by its <strong>Vehicle Category</strong> (Motorcycle, Car, Bus, Heavy Equipment…) and its
+        <strong>Powertrain Family</strong> (ICE/Fuel, BEV, HEV, PHEV, REEV or FCEV). Every company starts with ready-made
+        settings; change them here to fit your workshop.</p>
+
+      <h2 id="preview">Preview</h2>
+      <figure><img src="img/40-setting-preview.png" alt="The Preview with Motorcycle and ICE/Fuel picked" loading="lazy"></figure>
+      <p>Pick a <span class="ui">Vehicle category</span> and a <span class="ui">Powertrain family</span> to see what a job card
+        for that vehicle will ask: every powertrain detail, diagnostic check and QC check, tagged <em>Mandatory</em>,
+        <em>Optional</em>, <em>Hidden</em> or <em>Not configured</em>. A QC check that stops delivery is also tagged
+        <em>Blocks delivery</em>. Nothing in the preview is saved.</p>
+
+      <h2 id="rules">Rules: which vehicles a field or check applies to</h2>
+      <figure><img src="img/49-setting-field-edit.png" alt="Edit Field dialog with its Applies to rules" loading="lazy"></figure>
+      <p>Every powertrain field and every check has an <span class="ui">Applies to</span> list. Each rule is one row:
+        <em>Vehicle category × Powertrain family → Mandatory / Optional / Hidden</em>.</p>
+      <ul>
+        <li><strong>Any</strong> on either side covers every value on that side.</li>
+        <li><strong>Mandatory</strong> must be answered: a powertrain field before submit, a diagnostic check before work starts, a QC check before QC can pass.</li>
+        <li><strong>Optional</strong> is asked but can be left empty. <strong>Hidden</strong> is not asked, even when a broader rule would ask it.</li>
+        <li>With <strong>no rules at all</strong>, the field or check is never asked.</li>
+        <li>When two rules match, the <strong>more specific</strong> one wins. "Any category × BEV: Mandatory" with "Scooter × BEV: Optional" makes it optional on electric scooters and mandatory on every other electric vehicle.</li>
+      </ul>
+      <div class="callout">
+        <span class="title">How changes reach open job cards</span>
+        Powertrain field changes show on open job cards too. Diagnostics and QC checks are copied to a job card the first
+        time they are saved there; after that only Mandatory / Optional follows your changes.
+      </div>
+
+      <h2 id="powertrain-fields">Powertrain fields</h2>
+      <figure><img src="img/41-setting-powertrain-fields.png" alt="The Powertrain fields tab" loading="lazy"></figure>
+      <p>The fields of a job card's Powertrain details section. Each has a <span class="ui">Key</span> (fixed), a
+        <span class="ui">Type</span> (Text, Number, Date, Bool or Choice), an optional <span class="ui">Unit</span> and range,
+        its rules, and an <span class="ui">Active</span> switch.</p>
+      <ol class="steps">
+        <li>Click <span class="ui">Add Field</span>.</li>
+        <li>Enter a <span class="ui">Key</span> (it cannot be changed later) and the <span class="ui">Label</span> the job card shows.</li>
+        <li>Pick the <span class="ui">Data type</span>; for a number add unit, minimum and maximum; for a choice pick the list it comes from.</li>
+        <li>Under <span class="ui">Applies to</span>, click <span class="ui">Add Rule</span> for each kind of vehicle, and pick its requirement.</li>
+        <li>Click <span class="ui">Save</span>.</li>
+      </ol>
+      <p>Switch <span class="ui">Active</span> off to stop asking a field without losing it. Deleting a field keeps answers
+        already recorded on job cards.</p>
+
+      <h2 id="diagnostics">Diagnostics</h2>
+      <figure><img src="img/42-setting-diagnostics.png" alt="The Diagnostics tab" loading="lazy"></figure>
+      <p>The inspection checklist. Each version is its own block, tagged <em>Active</em> or <em>Superseded</em>. Click the
+        pencil on a check to edit its name, the measured condition and unit, the allowed range (a reading inside is Pass,
+        outside Attention; no range makes it a visual check), whether a fault code may go with it, and its rules. Checks are
+        not added or removed here: hide a check for a vehicle with a <em>Hidden</em> rule.</p>
+
+      <h2 id="qc-gate">QC gate</h2>
+      <figure><img src="img/43-setting-qc-gate.png" alt="The QC gate tab" loading="lazy"></figure>
+      <p>Laid out like Diagnostics, with two differences: the QC person picks Pass, Fail or N/A (a range is only a guide),
+        and a check can be marked <strong>Blocks delivery</strong>: it must be Pass or N/A before the vehicle can be billed
+        and delivered.</p>
+
+      <h2 id="service-schedule">Service schedule</h2>
+      <figure><img src="img/44-setting-service-schedule.png" alt="The Service schedule tab" loading="lazy"></figure>
+      <p>Decides which <span class="ui">Service Visit</span> a job card is due for. Each schedule covers one vehicle category
+        × powertrain family and lists its <strong>milestones</strong>, each due after so many days <em>or</em> so much
+        distance (or running hours), whichever comes first. After the last milestone a schedule can <strong>repeat</strong>.</p>
+      <ol class="steps">
+        <li>Click <span class="ui">Add Schedule</span>.</li>
+        <li>Pick the vehicle category and powertrain family (either can be <em>Any</em>), and whether it is measured in kilometres or hours.</li>
+        <li>Click <span class="ui">Add Milestone</span> for each visit, with its days and/or distance.</li>
+        <li>Fill in <span class="ui">Repeat every</span> under <em>After the last milestone</em>, or leave it empty.</li>
+        <li>Click <span class="ui">Save</span>.</li>
+      </ol>
+      <p>Only one schedule can cover a given combination. To delete one, open it with the pencil and click
+        <span class="ui">Delete</span>. <span class="ui">Check coverage</span> shows which schedule reaches a vehicle.</p>
+
+      <h2 id="technicians">Technicians</h2>
+      <figure><img src="img/45-setting-technicians.png" alt="The Technicians tab" loading="lazy"></figure>
+      <p>Records which qualifications each employee holds. Click the pencil, tick their <span class="ui">Qualifications</span>
+        (⚡ marks one that certifies high-voltage work), and click <span class="ui">Save</span>. A high-voltage vehicle can
+        only be assigned to a technician tagged <em>HV certified</em>, and a job card's Required Qualification must be one
+        the technician holds.</p>
+
+      <h2 id="stock-link">Stock link</h2>
+      <figure><img src="img/46-setting-stock-link.png" alt="The Stock link tab" loading="lazy"></figure>
+      <p>Tells a job card where to find a vehicle's details in <strong>Stock Records</strong>, so a VIN typed on a new job
+        card can fill them. Pick the stock field(s) that hold the VIN, give each stock category the Vehicle Category and
+        Powertrain Family it stands for, add mappings from stock fields to powertrain fields, and click
+        <span class="ui">Save</span>. It needs the Inventory module.</p>
+
+      <h2 id="floor-entry">Floor entry</h2>
+      <figure><img src="img/47-setting-floor-entry.png" alt="The Floor entry tab" loading="lazy"></figure>
+      <p>Choose <strong>Device</strong> or <strong>Paper</strong> and click <span class="ui">Save</span>. The change applies to
+        every job card of the company, including ones under way. See
+        <a href="printing.html#floor-entry">Printing and paper floor entry</a>.</p>
+
+      <h2 id="labour">Labour products</h2>
+      <p>Every estimate line is a product, so labour is set up as <strong>service products</strong>.
+        <span class="ui">Add starter labour list</span> adds Brake Service, Vehicle Wash / Cleaning, CNG/LPG Leakage Test,
+        EV Battery/Inverter Diagnostic, Hydrogen Safety Inspection, Scooter CVT Service and General Labour (per hour) under
+        <em>Workshop Labour</em>, with no stock and no price. Names you already have are skipped. Set their prices in
+        Product Pricing, or type the rate on the job card. The button needs the Create right.</p>
+
+      <div id="pager"></div>
+    </main>
+    <aside class="toc" id="toc"></aside>
+  </div>
+</body>
+</html>

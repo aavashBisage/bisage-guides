@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stages and moves · Job Card · BISage Guides</title>
+  <link rel="icon" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="menu-toggle" aria-label="Open the menu">&#9776;</button>
+    <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="BISage"> BISage <span>Guides</span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
+    <main>
+      <h1>Stages and moves</h1>
+      <p class="lead">Where a job card can be, and the buttons that move it on. The buttons sit at the top of the job card,
+        next to its stage.</p>
+
+      <figure><img src="img/22-in-progress.png" alt="An In Progress job card with Send to QC, Waiting for Parts, Hold and Cancel Job" loading="lazy">
+        <figcaption>Only the moves that are possible now are shown. A move saves your unsaved edits on the job card first.</figcaption></figure>
+
+      <h2 id="stages">The stages</h2>
+      <table>
+        <tr><th>Stage</th><th>What it means</th><th>Next</th></tr>
+        <tr><td><strong>Draft</strong></td><td>Being filled in at the counter</td><td>Submit</td></tr>
+        <tr><td><strong>Submitted</strong></td><td>Waiting for a supervisor to approve it</td><td>Approve → Assigned, or Reject → Draft</td></tr>
+        <tr><td><strong>Assigned</strong></td><td>Approved, with a technician; work has not started</td><td>Start Work</td></tr>
+        <tr><td><strong>In Progress</strong></td><td>The technician is working on it</td><td>Send to QC, or Waiting for Parts</td></tr>
+        <tr><td><strong>Awaiting Parts</strong></td><td>Work stopped until parts arrive</td><td>Parts Arrived → In Progress</td></tr>
+        <tr><td><strong>QC Pending</strong></td><td>The work is done; the quality check is being filled in</td><td>QC Passed, or Back to Work</td></tr>
+        <tr><td><strong>Ready for Delivery</strong></td><td>QC passed; billed through POS here</td><td>Deliver</td></tr>
+        <tr><td><strong>Delivered</strong></td><td>The vehicle has been handed back</td><td>Close Job</td></tr>
+        <tr><td><strong>Closed</strong></td><td>Finished; nothing can change</td><td>—</td></tr>
+        <tr><td><strong>On Hold</strong></td><td>Paused from Assigned, In Progress or Awaiting Parts</td><td>Release → the stage it was held from</td></tr>
+        <tr><td><strong>Cancelled</strong></td><td>Stopped; cannot be reopened</td><td>—</td></tr>
+      </table>
+
+      <h2 id="submit">Submit and approve</h2>
+      <p>Whether a job card needs approval is your company's choice (Company Structure → Settings → Require Approvals,
+        the Job Card tick):</p>
+      <ul>
+        <li><strong>Approval needed:</strong> the button reads <span class="ui">Submit</span>. The job card goes to Submitted and waits.</li>
+        <li><strong>Approval not needed:</strong> the button reads <span class="ui">Submit &amp; Assign</span> and the job card goes straight to Assigned. Pick the Assigned Technician first. The history records "Approved automatically".</li>
+      </ul>
+      <p>Before submitting, the <span class="ui">Engine / Motor Number</span> (and Voltage Class on electric and hybrid
+        vehicles) must be saved under Powertrain details.</p>
+      <figure><img src="img/18-approve-buttons.png" alt="A submitted job card with Approve and Reject" loading="lazy"></figure>
+      <p>To approve, you need the <strong>Approve</strong> right and an <span class="ui">Assigned Technician</span> on the job
+        card; then click <span class="ui">Approve</span>. To send it back, click <span class="ui">Reject</span>, enter a
+        <span class="ui">Reason</span> and confirm: the job card returns to Draft. The person who submitted a job card
+        cannot approve or reject it. Head office can approve a branch's job card without switching office.</p>
+
+      <h2 id="work">Doing the work</h2>
+      <table>
+        <tr><th>Button</th><th>From</th><th>What it checks</th></tr>
+        <tr><td><span class="ui">Start Work</span></td><td>Assigned</td><td>The customer approved the estimate, and every mandatory diagnostic check is answered and saved</td></tr>
+        <tr><td><span class="ui">Waiting for Parts</span></td><td>In Progress</td><td>—</td></tr>
+        <tr><td><span class="ui">Parts Arrived</span></td><td>Awaiting Parts</td><td>—</td></tr>
+        <tr><td><span class="ui">Send to QC</span></td><td>In Progress</td><td>A QC checklist is set up with a check that applies to this vehicle</td></tr>
+        <tr><td><span class="ui">Hold</span></td><td>Assigned, In Progress, Awaiting Parts</td><td>—</td></tr>
+        <tr><td><span class="ui">Release</span></td><td>On Hold</td><td>Returns to the stage it was held from</td></tr>
+      </table>
+      <figure><img src="img/20-before-work.png" alt="The Before work starts box on the estimate" loading="lazy">
+        <figcaption>While Assigned, the estimate shows whether both Start Work conditions are met.</figcaption></figure>
+
+      <h2 id="qc">QC</h2>
+      <figure><img src="img/25-qc-saved.png" alt="A saved QC checklist, cleared for delivery" loading="lazy"></figure>
+      <ol class="steps">
+        <li>Answer each check <span class="ui">Pass</span>, <span class="ui">Fail</span> or <span class="ui">N/A</span>, with <span class="ui">Evidence</span> and <span class="ui">Remarks</span> where useful.</li>
+        <li>Pick <span class="ui">QC by</span> for every answered check (or use <span class="ui">QC by (all answered checks)</span>).</li>
+        <li>Click <span class="ui">Save QC</span>, then <span class="ui">QC Passed</span> at the top.</li>
+      </ol>
+      <p>The banner shows <em>Cleared for delivery</em> or <em>Delivery blocked</em>, and why. Checks tagged <em>Blocks
+        delivery</em> must be Pass or N/A, and mandatory checks must be answered.</p>
+      <ul>
+        <li><span class="ui">Back to Work</span> sends the job card back to In Progress and clears the checks that failed. Pass and N/A answers are kept. Save QC again before QC Passed.</li>
+        <li><span class="ui">Re-check QC</span>, on a job card that is Ready for Delivery, takes it back to QC Pending and keeps the answers.</li>
+        <li>Neither is possible once the job card is billed.</li>
+      </ul>
+
+      <h2 id="billing">Billing and delivery</h2>
+      <figure><img src="img/30-billed.png" alt="The Billing and delivery panel after billing" loading="lazy"></figure>
+      <p><span class="ui">Send to POS</span> in the <span class="ui">Billing &amp; delivery</span> panel opens POS with the job
+        card's customer and the lines the customer pays for. It needs the POS <strong>Create</strong> right, and the job card
+        must be Ready for Delivery, approved by the customer, QC-passed, with something for the customer to pay. On a job card
+        bill, items, quantities, prices and the customer are fixed, and loyalty points, schemes, price overrides and free
+        quantities cannot be used. POS works out the tax again for the day it bills, so its total is the final one.</p>
+      <p>Once billed, prices, lines, the received date and the customer's answer can no longer change. Parts on Warranty,
+        Internal and Goodwill lines are not billed and not taken out of stock: issue them from stock yourself.</p>
+      <p><span class="ui">Deliver</span> needs the job card billed, QC-passed and approved by the customer, and is done from
+        the job card's own office. A job card with nothing for the customer to pay is delivered without a bill (the Invoice
+        shows <em>No charge</em>). If the bill is returned in full before delivery, send it to POS again.</p>
+      <p>When the job card reaches Ready for Delivery, the customer can be messaged by WhatsApp or SMS, once, if your
+        administrator has switched that on and the customer has agreed to messages.</p>
+
+      <h2 id="close">Close, cancel or delete</h2>
+      <table>
+        <tr><th>Button</th><th>When</th><th>Effect</th></tr>
+        <tr><td><span class="ui">Close Job</span></td><td>Delivered</td><td>Finishes the job card. Nothing can change afterwards. Payment is followed up in Sales.</td></tr>
+        <tr><td><span class="ui">Cancel Job</span></td><td>Any stage before QC</td><td>Stops the job card. It stays in the list and cannot be reopened. Its gate pass is freed.</td></tr>
+        <tr><td><span class="ui">Delete</span></td><td>Draft only</td><td>Removes the draft (and its photos) from the list.</td></tr>
+      </table>
+      <figure><img src="img/36-close-confirm.png" alt="The Close Job Card confirmation" loading="lazy"></figure>
+      <p>Close, Cancel and Delete all ask you to confirm, and discard any unsaved edits on the screen.</p>
+
+      <h2 id="locked">What locks when</h2>
+      <ul>
+        <li>The customer, the vehicle and its VIN lock once the job card is submitted.</li>
+        <li>Prices, lines, received date and the customer's answer lock once it is billed.</li>
+        <li>A Delivered, Closed or Cancelled job card opens read-only.</li>
+        <li>A job card can be changed only from its own office.</li>
+        <li>If someone else saves the same job card at the same moment, you see "This job card is being changed by someone else right now. Please try again."</li>
+      </ul>
+
+      <div id="pager"></div>
+    </main>
+    <aside class="toc" id="toc"></aside>
+  </div>
+</body>
+</html>

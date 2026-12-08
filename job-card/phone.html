@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>On the phone: floor board · Job Card · BISage Guides</title>
+  <link rel="icon" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="menu-toggle" aria-label="Open the menu">&#9776;</button>
+    <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="BISage"> BISage <span>Guides</span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
+    <main>
+      <h1>On the phone: floor board and short card</h1>
+      <p class="lead">Floor supervisors and technicians can follow and move job cards in a phone's browser, on two slim
+        screens. Sign in to BISage on the phone as usual.</p>
+
+      <h2 id="floor-board">Floor board</h2>
+      <figure class="phone"><img src="img/60-floor-board.png" alt="The floor board on a phone, sections per stage" loading="lazy"></figure>
+      <p>Click <span class="ui">Floor board</span> at the top of the Job Card list. It shows the job cards on the floor,
+        one section per stage: <strong>Assigned</strong>, <strong>In Progress</strong>, <strong>Awaiting Parts</strong>,
+        <strong>QC Pending</strong>, <strong>Ready for Delivery</strong> and <strong>On Hold</strong>, plus
+        <strong>Submitted</strong> when floor entry is on Paper. Each section shows how many job cards it holds and the
+        newest 20; <span class="ui">See all … in the list</span> opens the rest.</p>
+      <p>Each card shows the registration, number, model, customer, technician and received date. On Paper floor entry, a
+        job card whose floor details are not posted yet is flagged <em>Floor details pending</em>.</p>
+      <ul>
+        <li><span class="ui">Assigned to me</span> shows only your own job cards (when your login is linked to your employee record).</li>
+        <li>The board reads itself again every minute while it is on screen. <span class="ui">Refresh</span> reads it now; <span class="ui">List</span> goes back to the list.</li>
+      </ul>
+
+      <h2 id="short-card">Short card</h2>
+      <figure class="phone"><img src="img/61-short-card.png" alt="The short card of an In Progress job card on a phone" loading="lazy"></figure>
+      <p>Tap a job card on the board to open its short card: the stage, customer, vehicle, VIN, technician, received date,
+        complaint, condition on arrival and accessories. <span class="ui">Full form</span> opens the whole job card;
+        <span class="ui">Board</span> goes back.</p>
+      <table>
+        <tr><th>Button or section</th><th>What it does</th></tr>
+        <tr><td><span class="ui">Post floor details</span></td><td>Paper floor entry only: marks the floor details as posted</td></tr>
+        <tr><td>Stage buttons</td><td>Approve, Start Work, Waiting for Parts, Parts Arrived, Send to QC, QC Passed, Back to Work, Hold, Release, Cancel Job and Close Job, each only where the full job card would offer it. Cancel, Hold, Close and Back to Work ask you to confirm first.</td></tr>
+        <tr><td>Diagnostics</td><td>The diagnostics checklist, saved with <span class="ui">Save diagnostics</span></td></tr>
+        <tr><td>QC</td><td>The QC checklist, from QC Pending on, saved with <span class="ui">Save QC</span></td></tr>
+        <tr><td>Photos</td><td><span class="ui">Add photo</span> asks the phone for its camera</td></tr>
+      </table>
+      <p>The moves follow the same rules as the full job card, and a refused move shows its reason. Leaving the short card
+        with unsaved answers asks before discarding them.</p>
+      <div class="callout">
+        <span class="title">Done in the full form</span>
+        Creating and editing a job card, Submit, Reject, Delete, Re-check QC, the estimate and the customer's answer,
+        powertrain details, billing, delivery, printing and the Gate Pass link.
+      </div>
+
+      <div id="pager"></div>
+    </main>
+    <aside class="toc" id="toc"></aside>
+  </div>
+</body>
+</html>

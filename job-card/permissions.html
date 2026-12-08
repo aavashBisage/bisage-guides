@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Permissions · Job Card · BISage Guides</title>
+  <link rel="icon" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="menu-toggle" aria-label="Open the menu">&#9776;</button>
+    <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="BISage"> BISage <span>Guides</span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
+    <main>
+      <h1>Permissions</h1>
+      <p class="lead">What each right lets a role do. Rights are given to roles under User Admin → Roles.</p>
+
+      <h2 id="job-card">Job Card</h2>
+      <table>
+        <tr><th>Right</th><th>Effect</th></tr>
+        <tr><td><strong>View</strong></td><td>See the list and open job cards read-only. Enough for the floor board and short card.</td></tr>
+        <tr><td><strong>Create</strong></td><td>Create job cards</td></tr>
+        <tr><td><strong>Edit</strong></td><td>Change job cards, save diagnostics, powertrain details, estimate and QC, add and remove photos, record the customer's answer, post floor details, link a Gate Pass In, add report notes, and every stage move except approve</td></tr>
+        <tr><td><strong>Approve</strong></td><td>Approve or reject a submitted job card</td></tr>
+        <tr><td><strong>Delete</strong></td><td>Delete a draft job card</td></tr>
+        <tr><td><strong>Download</strong></td><td>Print the job card</td></tr>
+      </table>
+
+      <h2 id="other">Rights from other screens</h2>
+      <table>
+        <tr><th>To…</th><th>You also need</th></tr>
+        <tr><td>Send a job card to POS</td><td>POS <strong>Create</strong></td></tr>
+        <tr><td>Fill a job card from Stock Records</td><td>Stock Record <strong>View</strong></td></tr>
+        <tr><td>List Gate Pass In numbers</td><td>Gate Pass <strong>View</strong></td></tr>
+        <tr><td>Open the Job Card Report</td><td>Job Card Report <strong>View</strong>; <strong>Download</strong> for Export</td></tr>
+        <tr><td>Change Job Card Setting (incl. Floor entry and Stock link)</td><td>Job Card Setting <strong>Edit</strong> (Create / Delete for fields and schedules)</td></tr>
+        <tr><td>Change Master Lists</td><td>Master Lists <strong>Create</strong> / <strong>Edit</strong></td></tr>
+      </table>
+
+      <h2 id="example-roles">An example set of roles</h2>
+      <p>The walkthrough uses four roles like these. Yours may differ.</p>
+      <table>
+        <tr><th>Role</th><th>Rights</th></tr>
+        <tr><td>Service advisor</td><td>Job Card View, Create, Edit, Delete, Download · Job Card Report View · CRM Customers View, Create</td></tr>
+        <tr><td>Supervisor</td><td>Job Card View, Edit, Approve, Download · Job Card Report View, Download · Job Card Setting View, Edit · Master Lists View</td></tr>
+        <tr><td>Technician</td><td>Job Card View, Edit, Download</td></tr>
+        <tr><td>Cashier</td><td>Job Card View, Download · POS View, Create · Invoices View, Download</td></tr>
+      </table>
+
+      <h2 id="office">Office rules</h2>
+      <ul>
+        <li>A job card can be changed only from its own office. Other offices that can see it can read it.</li>
+        <li>Head office can approve a branch's job card without switching office.</li>
+        <li><span class="ui">Assigned to me</span> needs your login linked to your employee record.</li>
+      </ul>
+
+      <div id="pager"></div>
+    </main>
+    <aside class="toc" id="toc"></aside>
+  </div>
+</body>
+</html>
