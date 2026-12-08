@@ -1,4 +1,4 @@
-# bisage.github.io
+# bisage-guides
 
 GitHub Pages guides for using the BISage application, written in plain HTML and CSS. There is no build step.
 
@@ -35,6 +35,6 @@ Serve the folder from a local web server, for example `python -m http.server 800
 
 In the repository's **Settings → Pages**, set the source to **Deploy from a branch**, branch `main`, folder `/ (root)`.
 This repository is not named `<owner>.github.io`, so GitHub serves it as a project site under
-`https://<owner>.github.io/bisage.github.io/`. All the links are relative, so it works at that address.
+`https://<owner>.github.io/bisage-guides/`. All the links are relative, so it works at that address.
 
 The screenshots come from a demonstration company: the names, numbers and vehicles in them are sample data.

@@ -46,8 +46,21 @@
    * `here` is the current address with its #fragment and ?query removed.
    */
   function isCurrent(page, here) {
-    // TODO(human)
-    return false;
+    return samePage(new URL(page.href, ROOT).href, here);
+  }
+
+  // Two addresses name the same page once both are spelled the way GitHub Pages serves them:
+  // a folder address ("…/job-card/") is its index.html, and an address without an extension
+  // ("…/job-card/form") is the .html file. Letter case is ignored, as Windows and a local
+  // preview serve either spelling.
+  function samePage(a, b) {
+    var canon = function (u) {
+      u = decodeURI(u).toLowerCase();
+      if (u.endsWith('/')) return u + 'index.html';
+      if (!/\.[a-z0-9]+$/.test(u.slice(u.lastIndexOf('/') + 1))) return u + '.html';
+      return u;
+    };
+    return canon(a) === canon(b);
   }
 
   function el(tag, attrs, text) {
