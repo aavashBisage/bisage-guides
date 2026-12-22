@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Walkthrough: one medicine from shelf to sale · Pharmacy · BISage Guides</title>
+  <link rel="icon" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="menu-toggle" aria-label="Open the menu">&#9776;</button>
+    <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="BISage"> BISage <span>Guides</span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
+    <main>
+      <h1>Walkthrough: one medicine from shelf to sale</h1>
+      <p class="lead">Follow one medicine through BISage: add it, buy it, watch its expiry, sell it and find the prescription again.</p>
+<p>Red boxes on the screenshots show where to click or type, numbered in order. The screenshots use sample data, so the medicine names change from step to step. Click a screenshot to enlarge it.</p>
+
+<h2 id="before">Before you start</h2>
+<ul>
+  <li>Sign in and check that the company and office at the top of the screen are yours.</li>
+  <li>The <span class="ui">Pharmacy</span> setting must be on. Prescriptions also need the <span class="ui">Prescription</span> module. Your administrator does both.</li>
+  <li>If a menu or button in a step is missing, your user does not have permission for it. Ask your administrator.</li>
+</ul>
+
+<h2 id="add">1. Add the medicine</h2>
+<p>Do this once for each medicine.</p>
+<ol class="steps">
+  <li>In the left menu open <span class="ui">Master Setting → Resource Details</span>. A “resource” is BISage’s word for an item. Click <span class="ui">New</span>.</li>
+</ol>
+<figure><img src="img/item-list.png" alt="The item list with the New button marked" loading="lazy"></figure>
+<ol class="steps" start="2" style="counter-reset: step 1">
+  <li>Type the name, pick its category and pick the unit you count it in (<span class="ui">Base Unit</span>).</li>
+  <li>Fill in the fields under <span class="ui">Custom Attributes</span>, such as generic name and strength.</li>
+  <li>Click <span class="ui">Set Resource Types &amp; Tax</span>.</li>
+</ol>
+<figure><img src="img/item-new.png" alt="A new item with name, category, unit and the types button marked" loading="lazy"></figure>
+<ol class="steps" start="5" style="counter-reset: step 4">
+  <li>Tick <span class="ui">Stock</span>, so BISage counts it, and <span class="ui">Sales</span>, so you can sell it. Choose the tax rates that apply, then click <span class="ui">OK</span>. Ask your accountant if you are unsure of the tax.</li>
+  <li>Click <span class="ui">Save All</span>.</li>
+</ol>
+<figure><img src="img/item-types.png" alt="Stock and Sales ticked in Resource Types and Tax" loading="lazy"></figure>
+<div class="callout"><span class="title">Selling price</span>
+The medicine also needs a selling price before you sell it. Pricing is not covered here; ask whoever manages prices.</div>
+
+<h2 id="opening">2. Enter stock you already have</h2>
+<p>Medicines that were on your shelves when you started using BISage go in as an <em>opening balance</em>. A new delivery from a supplier does not: record it as a purchase (the next step).</p>
+<ol class="steps">
+  <li>Open <span class="ui">Inventory → Opening Balances</span>, stay on the <span class="ui">Stock</span> tab and click <span class="ui">New</span>.</li>
+</ol>
+<figure><img src="img/ob-list.png" alt="The opening balance list with the New button marked" loading="lazy"></figure>
+<ol class="steps" start="2" style="counter-reset: step 1">
+  <li>Check the <span class="ui">Fiscal Year</span>, pick the medicine in <span class="ui">Resource Detail</span> and click <span class="ui">Load</span>.</li>
+  <li>Type the <span class="ui">Opening Qty</span> (how many you hold) and the <span class="ui">Opening Amount</span> (what they are worth in total, not per unit). Here 100 tablets are worth 500.</li>
+  <li>Check the date, click the box icon to enter the batch and expiry date from the pack, then click <span class="ui">Save All</span>.</li>
+</ol>
+<figure><img src="img/ob-row.png" alt="Item, Load, quantity, amount, batch icon and Save All marked" loading="lazy"></figure>
+
+<h2 id="buy">3. Record the delivery</h2>
+<ol class="steps">
+  <li>Open <span class="ui">Purchase → Purchases</span> and click <span class="ui">Create</span>.</li>
+</ol>
+<figure><img src="img/purchase-list.png" alt="The purchase list with the Create button marked" loading="lazy"></figure>
+<ol class="steps" start="2" style="counter-reset: step 1">
+  <li>Pick the <span class="ui">Supplier</span> and type the number printed on their bill in <span class="ui">Invoice Number</span>. Choose whether you paid or owe (<span class="ui">Transaction Type</span>) and fill in <span class="ui">Date</span>.</li>
+  <li>Under <span class="ui">Items</span>, type the medicine’s name in <span class="ui">Resource</span>, then the quantity and the rate (your price per unit).</li>
+  <li>Click the box icon beside the quantity to enter the batch.</li>
+</ol>
+<figure><img src="img/purchase-header.png" alt="Supplier, invoice number, item, batch icon and Post button marked" loading="lazy"></figure>
+<ol class="steps" start="5" style="counter-reset: step 4">
+  <li>Tick <span class="ui">Expiry Details</span>. Copy the batch number and expiry date from the medicine’s pack, then click <span class="ui">Ok</span>.</li>
+</ol>
+<figure><img src="img/purchase-batch.png" alt="Batch and expiry details marked" loading="lazy"></figure>
+<ol class="steps" start="6" style="counter-reset: step 5">
+  <li>Check the bill against the paper one and click <span class="ui">Post</span>. Posting is final; click <span class="ui">Save as Draft</span> if you are not ready.</li>
+</ol>
+
+<h2 id="watch">4. Check the stock</h2>
+<p>Open <span class="ui">Inventory → Reports</span> and click <span class="ui">Batch-wise Stock</span>. Each batch shows how many days are left. Scroll right to see them. Sell the batch that expires first.</p>
+<figure><img src="img/batch-status.png" alt="Days left and status of each batch" loading="lazy"></figure>
+
+<p>Packs that have expired or been damaged are not for sale. <a href="wastage.html">Record them as wastage</a>.</p>
+
+<h2 id="sell">5. Sell it</h2>
+<ol class="steps">
+  <li>Open <span class="ui">Sales → Point of Sale</span>. Click the cog at the top right and turn on <span class="ui">Batch &amp; expiry</span>. You only do this once on each computer.</li>
+</ol>
+<figure><img src="img/pos-settings.png" alt="The Batch and expiry switch marked" loading="lazy"></figure>
+<ol class="steps" start="2" style="counter-reset: step 1">
+  <li>Type the medicine’s name in the search box and pick it.</li>
+  <li>Click the box icon beside the quantity. Check that the batch matches the pack in your hand, then click <span class="ui">Ok</span>.</li>
+</ol>
+<figure><img src="img/pos-batch.png" alt="The batch icon, batch list and Ok button marked" loading="lazy"></figure>
+
+<h2 id="rx">6. Add the prescription</h2>
+<ol class="steps">
+  <li>Click <span class="ui">Prescription</span>. Type the doctor’s name; the rest is optional. Click <span class="ui">Done</span>.</li>
+</ol>
+<figure><img src="img/pos-rx-dialog.png" alt="Doctor name and Done button marked" loading="lazy"></figure>
+<ol class="steps" start="2" style="counter-reset: step 1">
+  <li>Check that the prescription label shows under the buttons, take the payment and click <span class="ui">Submit</span>.</li>
+</ol>
+<figure><img src="img/pos-rx-chip.png" alt="The prescription label and Submit button marked" loading="lazy"></figure>
+
+<h2 id="find">7. Find it later</h2>
+<p>Open <span class="ui">Prescriptions → Prescriptions</span> and search by doctor or prescription number. The <span class="ui">Bill</span> column tells you which sale it belongs to.</p>
+<figure><img src="img/rx-list.png" alt="The list of prescriptions" loading="lazy"></figure>
+<div class="callout tip"><span class="title">More detail on any screen</span>
+This guide covers the main steps. BISage has its own user manual: click the <span class="ui">?</span> button at the top of any screen, or press <kbd>F1</kbd>. It opens at that screen’s page where there is one.</div>
+
+      <div id="pager"></div>
+    </main>
+    <aside class="toc" id="toc"></aside>
+  </div>
+</body>
+</html>

@@ -7,6 +7,7 @@ GitHub Pages guides for using the BISage application, written in plain HTML and 
 | Guide | Start page |
 |---|---|
 | Job Card | `job-card/index.html` (the walkthrough is `job-card/walkthrough.html`) |
+| Pharmacy | `pharmacy/index.html` |
 
 ## Layout
 

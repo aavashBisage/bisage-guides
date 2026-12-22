@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Where medicine details show · Pharmacy · BISage Guides</title>
+  <link rel="icon" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="menu-toggle" aria-label="Open the menu">&#9776;</button>
+    <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="BISage"> BISage <span>Guides</span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
+    <main>
+      <h1>Where medicine details show</h1>
+      <p class="lead">What you see on a purchase, on a bill, and for items whose units are tracked one by one.</p>
+<h2 id="two">Two kinds of detail</h2>
+<p>Each attribute on a category has a <span class="ui">Per Unit</span> tick that decides how it behaves.</p>
+<table>
+  <tr><th></th><th>Per Unit off</th><th>Per Unit on</th></tr>
+  <tr><td>Use it for</td><td>What is the same for every pack: strength, dosage form, manufacturer</td><td>What differs from unit to unit, such as a serial number on a device</td></tr>
+  <tr><td>Where you type it</td><td>Once, on the item</td><td>For every unit, in Stock Record</td></tr>
+  <tr><td>On a purchase</td><td>Shown under <span class="ui">Product Info</span> in the batch box</td><td>Not typed on the purchase</td></tr>
+  <tr><td>At the register</td><td>Nothing to choose</td><td>You choose which units you are selling</td></tr>
+  <tr><td>On the printed invoice</td><td>Not printed</td><td>Printed for each unit sold</td></tr>
+</table>
+<figure><img src="img/category-perunit.png" alt="The Per Unit column on the Attributes tab" loading="lazy"></figure>
+
+<h2 id="purchase">On a purchase</h2>
+<p>Click the box icon on the item line. <span class="ui">Product Info</span> shows the details already saved on the item, so you can check them against the pack. You cannot change them there, and only filled fields appear.</p>
+<figure><img src="img/purchase-batch.png" alt="Product Info with strength and dosage form in the batch box" loading="lazy"></figure>
+
+<h2 id="invoice">On the invoice</h2>
+<p>Open <span class="ui">Sales → Invoices</span>, then use the ⋮ menu to <span class="ui">Print</span>. The bill shows your drug licence number (1) and the item’s name (2). It does not print strength, dosage form or manufacturer. A batch number and expiry date recorded on the sale print under the item name.</p>
+<figure><img src="img/inv-print.png" alt="A printed invoice with the licence number and item line marked" loading="lazy"></figure>
+<div class="callout"><span class="title">Put the strength in the name</span>
+Amoxicillin 250 and Amoxicillin 500 are two separate items, each with its own stock and details. Because the bill prints only the name, the name is what tells them apart.</div>
+
+<h2 id="units">Items tracked unit by unit</h2>
+<p>Most medicines are counted by quantity and batch, and need none of this. Use it only where each unit has its own identity.</p>
+<ol class="steps">
+  <li>On the category’s <span class="ui">Attributes</span> tab, tick <span class="ui">Per Unit</span> for that field and click <span class="ui">Save Attributes</span>.</li>
+  <li>In <span class="ui">Resource Details</span>, filter the list by the <span class="ui">Stock</span> group, tick the item, click <span class="ui">Group Update</span>, set <span class="ui">Stock Record</span> to Yes and save.</li>
+  <li>Record the goods with a <span class="ui">Store In</span> and finalize it.</li>
+  <li>Open <span class="ui">Inventory → Stock Record</span>, click <span class="ui">Create</span>, pick the Store In line and fill in one row per unit.</li>
+  <li>At the register, use the tag button on the item’s line to tick the units you are selling.</li>
+</ol>
+<figure><img src="img/stock-record.png" alt="The Stock Record list with the Create button marked" loading="lazy"></figure>
+<p>The invoice then lists each unit sold with its details, for example “Serial No: A1234”.</p>
+<div class="callout tip"><span class="title">More detail on any screen</span>
+This guide covers the main steps. BISage has its own user manual: click the <span class="ui">?</span> button at the top of any screen, or press <kbd>F1</kbd>. It opens at that screen’s page where there is one.</div>
+
+      <div id="pager"></div>
+    </main>
+    <aside class="toc" id="toc"></aside>
+  </div>
+</body>
+</html>

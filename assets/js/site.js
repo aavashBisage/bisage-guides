@@ -10,6 +10,31 @@
 (function () {
   'use strict';
 
+  // ---- light / dark ----
+  // The reader's choice is kept in the browser; until they make one, follow the system setting.
+  var KEY = 'bisage-guides-theme';
+  var system = window.matchMedia('(prefers-color-scheme: dark)');
+  var stored = function () { try { return localStorage.getItem(KEY); } catch (e) { return null; } };
+  var chosen = stored();
+  var themeButton = document.createElement('button');
+  themeButton.type = 'button';
+  themeButton.className = 'theme-toggle';
+  function applyTheme() {
+    var dark = chosen ? chosen === 'dark' : system.matches;
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    themeButton.textContent = dark ? '\u2600 Light' : '\u263E Dark';
+    themeButton.setAttribute('aria-label', 'Switch to ' + (dark ? 'light' : 'dark') + ' mode');
+  }
+  applyTheme();
+  system.addEventListener('change', applyTheme);
+  themeButton.addEventListener('click', function () {
+    chosen = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem(KEY, chosen); } catch (e) { /* private window: keep it for this page */ }
+    applyTheme();
+  });
+  var header = document.querySelector('.site-header');
+  if (header) header.appendChild(themeButton);
+
   // The site root, worked out from this script's own address (…/assets/js/site.js).
   // It is right both on GitHub Pages (https://<owner>.github.io/<repo>/) and when a page
   // is opened straight from disk or a local server, so no base path is written anywhere.
@@ -38,6 +63,20 @@
     { section: 'Help', pages: [
       { href: 'job-card/permissions.html', title: 'Permissions' },
       { href: 'job-card/troubleshooting.html', title: 'Troubleshooting' },
+    ]},
+    { section: 'Pharmacy', pages: [
+      { href: 'pharmacy/index.html', title: 'Overview' },
+      { href: 'pharmacy/walkthrough.html', title: 'Walkthrough: one medicine' },
+      { href: 'pharmacy/licence.html', title: 'Drug licence numbers' },
+      { href: 'pharmacy/items.html', title: 'Medicine details' },
+      { href: 'pharmacy/attributes.html', title: 'Where details show' },
+    ]},
+    { section: 'Daily work', pages: [
+      { href: 'pharmacy/purchase.html', title: 'Buying medicines' },
+      { href: 'pharmacy/selling.html', title: 'Selling at POS' },
+      { href: 'pharmacy/expiry.html', title: 'Expiry and batch stock' },
+      { href: 'pharmacy/wastage.html', title: 'Expired and damaged stock' },
+      { href: 'pharmacy/prescriptions.html', title: 'Prescriptions and prescribers' },
     ]},
   ];
 
@@ -76,7 +115,11 @@
 
   // ---- sidebar ----
   var sidebar = document.getElementById('sidebar');
-  NAV.forEach(function (group) {
+  // Show only the guide the current page belongs to (its top folder); other pages show all.
+  var guideOf = function (group) { return group.pages[0].href.split('/')[0]; };
+  var guide = here.slice(ROOT.href.length).split('/')[0].toLowerCase();
+  var known = NAV.some(function (g) { return guideOf(g) === guide; });
+  NAV.filter(function (g) { return !known || guideOf(g) === guide; }).forEach(function (group) {
     var ul = el('ul');
     group.pages.forEach(function (page) {
       var a = el('a', { href: new URL(page.href, ROOT).href }, page.title);
