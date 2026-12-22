@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prescriptions and prescribers · Pharmacy · BISage Guides</title>
+  <link rel="icon" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="menu-toggle" aria-label="Open the menu">&#9776;</button>
+    <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="BISage"> BISage <span>Guides</span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
+    <main>
+      <h1>Prescriptions and prescribers</h1>
+      <p class="lead">The two back-office lists under Prescriptions in the sidebar.</p>
+<h2 id="register">Prescriptions</h2>
+<p>A read-only list of every prescription recorded at the till: number, date on the slip, doctor, registration number, patient and bill. Search by prescription number, doctor or registration number. It shows the 50 most recent matches.</p>
+<figure><img src="img/rx-list.png" alt="The Prescriptions list" loading="lazy"></figure>
+<h2 id="prescribers">Prescribers</h2>
+<p>Your list of doctors. It fills itself from the till, and you can add, edit or delete here.</p>
+<ul>
+  <li>Two doctors cannot share a registration number.</li>
+  <li>Editing or deleting a doctor never changes an old prescription.</li>
+  <li>Entering a deleted doctor again brings them back.</li>
+</ul>
+<figure><img src="img/prescribers.png" alt="The Prescribers list" loading="lazy"></figure>
+<h2 id="permissions">Permissions</h2>
+<table>
+  <tr><th>To…</th><th>The user needs</th></tr>
+  <tr><td>Record a prescription at the register</td><td>The usual POS permission, plus <em>View</em> on Prescribers</td></tr>
+  <tr><td>Open the Prescriptions list</td><td><em>View</em> on Prescriptions</td></tr>
+  <tr><td>Add, edit or delete a doctor</td><td><em>Create</em>, <em>Edit</em> or <em>Delete</em> on Prescribers</td></tr>
+</table>
+<h2 id="trouble">If something is missing</h2>
+<table>
+  <tr><th>Problem</th><th>Check</th></tr>
+  <tr><td>No Prescription button on the register</td><td>The company is a pharmacy, has the Prescription module, and you are not on a return.</td></tr>
+  <tr><td>A doctor is not offered</td><td>Try the registration number, and check <em>View</em> on Prescribers.</td></tr>
+  <tr><td>No drug licence or CC fields anywhere</td><td>The Pharmacy setting is on, and you have signed in again since.</td></tr>
+</table>
+<div class="callout tip"><span class="title">More detail on any screen</span>
+This guide covers the main steps. BISage has its own user manual: click the <span class="ui">?</span> button at the top of any screen, or press <kbd>F1</kbd>. It opens at that screen’s page where there is one.</div>
+
+      <div id="pager"></div>
+    </main>
+    <aside class="toc" id="toc"></aside>
+  </div>
+</body>
+</html>

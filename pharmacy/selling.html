@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Selling at POS · Pharmacy · BISage Guides</title>
+  <link rel="icon" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="menu-toggle" aria-label="Open the menu">&#9776;</button>
+    <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="BISage"> BISage <span>Guides</span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
+    <main>
+      <h1>Selling at POS</h1>
+      <p class="lead">Sell from a named batch, and record the prescription while you ring the sale.</p>
+<h2 id="batch">Pick the batch</h2>
+<ol class="steps">
+  <li>On the register, open the settings cog and turn on <span class="ui">Batch &amp; expiry</span>. It is remembered on that computer.</li>
+  <li>Add the item, then click the box icon beside its quantity.</li>
+  <li>The batch that expires soonest is already chosen. Change it if you are handing over a different one. Tick <span class="ui">Manual</span> to type a batch that is not listed.</li>
+</ol>
+<figure><img src="img/pos-settings.png" alt="The Batch and expiry switch" loading="lazy"></figure>
+<figure><img src="img/pos-batch.png" alt="Choosing a batch at the register" loading="lazy"></figure>
+<p>The list can show the expiry as a BS month (here 2083-08) while the date beside it is AD (2026-12).</p>
+<div class="callout warn"><span class="title">Read the expiry date before you press Ok</span>
+The batch offered first is the one with the earliest date, which may already have passed.</div>
+
+<h2 id="prescription">Record a prescription</h2>
+<p>The <span class="ui">Prescription</span> button sits beside <span class="ui">Hold</span>.</p>
+<ol class="steps">
+  <li>Add the items, then click <span class="ui">Prescription</span>.</li>
+  <li>Type the <span class="ui">Doctor / Prescriber</span>. Matching doctors are offered; picking one fills the registration and contact numbers. A new doctor is saved with the sale.</li>
+  <li>Add the <span class="ui">Council Reg. No.</span>, <span class="ui">Prescription No.</span>, <span class="ui">Prescription Date</span> and <span class="ui">Patient name</span> if you have them. Only the doctor’s name is required. <span class="ui">= Bill date</span> fills a same-day date.</li>
+  <li>Click <span class="ui">Done</span>. A chip appears under the buttons: click it to edit, or × to remove.</li>
+  <li>Click <span class="ui">Submit</span> as usual.</li>
+</ol>
+<figure><img src="img/pos-rx-dialog.png" alt="The prescription box at the register" loading="lazy"></figure>
+<figure><img src="img/pos-rx-chip.png" alt="A sale with its prescription chip" loading="lazy"></figure>
+<ul>
+  <li>For a second doctor’s slip, click <span class="ui">+ Add another prescription</span> (up to 5 per sale).</li>
+  <li>A sale with a prescription <strong>cannot be held</strong>.</li>
+  <li>The prescription is not printed, and a photo of the slip cannot be attached yet, although the box says it can be added later.</li>
+  <li>If the prescription is refused (for example dated after the bill), the sale is not saved. Fix it and submit again.</li>
+</ul>
+
+<h2 id="bills">Find it again</h2>
+<p>Open <span class="ui">Bills</span> (F9). A bill with a prescription has a <span class="ui">Prescription</span> badge, and the search also matches prescription number, doctor and registration number for the day shown.</p>
+<div class="callout tip"><span class="title">More detail on any screen</span>
+This guide covers the main steps. BISage has its own user manual: click the <span class="ui">?</span> button at the top of any screen, or press <kbd>F1</kbd>. It opens at that screen’s page where there is one.</div>
+
+      <div id="pager"></div>
+    </main>
+    <aside class="toc" id="toc"></aside>
+  </div>
+</body>
+</html>
