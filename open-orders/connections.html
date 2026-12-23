@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How other modules connect · Open Orders by Item · BISage Guides</title>
+  <link rel="icon" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="menu-toggle" aria-label="Open the menu">&#9776;</button>
+    <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="BISage"> BISage <span>Guides</span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
+    <main>
+      <h1>How other modules connect</h1>
+      <p class="lead">The report stores nothing. It works the figures out from other screens’ documents, and several screens work from the same figure.</p>
+<h2 id="changes">What changes the figures</h2>
+<ul>
+  <li><strong>Sales Order</strong>: submitting it puts its lines on the report. A draft does not.</li>
+  <li><strong>Delivery Challan</strong>: raises <span class="ui">Delivered</span> once it is final. A challan still in draft or waiting for approval holds the quantity but does not count as delivered. A voided challan stops counting.</li>
+  <li><strong>Sale made from the order</strong> (<span class="ui">Convert to Sale</span> at POS): raises <span class="ui">Delivered</span>. Billing only part of an order leaves the rest pending.</li>
+  <li><strong>Delivery Return</strong>: once final, takes the returned quantity off <span class="ui">Delivered</span>, so it is pending again.</li>
+  <li><strong>Close remainder</strong> on the order: moves quantity to <span class="ui">Closed</span>. <span class="ui">Reopen</span> brings it back. Quantity held on an unfinished challan is not closed.</li>
+  <li><strong>Purchase Order</strong>: fills <span class="ui">On order</span> while it is submitted and not yet copied into a purchase. It never changes what is pending.</li>
+  <li><strong>Work Order</strong>: fills <span class="ui">On work orders</span> while planned, released or running. It never changes what is pending.</li>
+</ul>
+<h2 id="shared">Screens that use the same pending figure</h2>
+<p>No screen reads the report itself. These screens use the same calculation it does, so changing an order, challan or sale changes them too.</p>
+<h3>Purchase: Requirements Worksheet</h3>
+<p>Its <span class="ui">Needed</span> column is the pending quantity. It then takes off stock and what is already on order to show what is <strong>short</strong>, and prepares Purchase Orders for it.</p>
+<figure><img src="img/worksheet.png" alt="The Requirements Worksheet showing what is needed, in stock, on order and short" loading="lazy"></figure>
+<div class="callout tip"><span class="title">If the two screens differ</span>
+The report filters by <strong>order date</strong>. The worksheet filters by <strong>expected delivery date</strong> and starts with no date set and <span class="ui">Only what is short</span> ticked.</div>
+<h3>Production: Work Order Planning</h3>
+<p>For items you make (those with a recipe in the ordered unit), <span class="ui">Needed</span> is the same pending quantity. It takes off finished stock and planned work to show what is still to be made.</p>
+<h3>Sales</h3>
+<ul>
+  <li><strong>Sales Order</strong>: the <span class="ui">Delivery</span> panel and the statuses <em>Part delivered</em>, <em>Delivered</em> and <em>Closed</em>.</li>
+  <li><strong>Delivery Challan and POS</strong>: will not let you deliver or bill more than is still pending.</li>
+  <li><strong>Scan POs</strong>: the worksheet’s <span class="ui">On open orders</span> figure.</li>
+</ul>
+<h3>Links to purchases and work</h3>
+<p>When a Purchase Order or Work Order is set aside for a Sales Order line, the quantity is checked against what that line still needs.</p>
+<h2 id="example">Example</h2>
+<p>Two orders for the same item, 10 and 5 boxes: the report shows <strong>15 pending</strong>.</p>
+<ul>
+  <li>A final challan delivers 4 of the first order: pending <strong>11</strong>.</li>
+  <li>3 boxes of the second order are sold from the order: pending <strong>8</strong>.</li>
+  <li>The rest of the first order (6) is closed: pending <strong>2</strong>.</li>
+  <li>The first order is reopened: pending <strong>8</strong> again.</li>
+</ul>
+
+      <div id="pager"></div>
+    </main>
+    <aside class="toc" id="toc"></aside>
+  </div>
+</body>
+</html>

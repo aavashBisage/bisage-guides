@@ -8,6 +8,7 @@ GitHub Pages guides for using the BISage application, written in plain HTML and 
 |---|---|
 | Job Card | `job-card/index.html` (the walkthrough is `job-card/walkthrough.html`) |
 | Pharmacy | `pharmacy/index.html` |
+| Open Orders by Item | `open-orders/index.html` |
 
 ## Layout
 
@@ -18,6 +19,7 @@ assets/js/site.js       sidebar, "On this page", previous/next and the screensho
 assets/img/             logo and favicon
 job-card/*.html         the Job Card guide pages
 job-card/img/*.png      its screenshots
+open-orders/*.html      the Open Orders by Item guide pages, screenshots in open-orders/img/
 .nojekyll               serve the files as they are (no Jekyll)
 ```
 

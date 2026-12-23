@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Using the report · Open Orders by Item · BISage Guides</title>
+  <link rel="icon" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="menu-toggle" aria-label="Open the menu">&#9776;</button>
+    <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="BISage"> BISage <span>Guides</span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
+    <main>
+      <h1>Using the report</h1>
+      <p class="lead">Search, read a row, open the orders behind it and export the result.</p>
+<h2 id="filter">1. Filter</h2>
+<p>Choose a <span class="ui">Period</span>, <span class="ui">Office</span>, <span class="ui">Customer</span> or <span class="ui">Item</span> (name or code, part of it is enough), then click <span class="ui">Search</span>. <span class="ui">Reset</span> clears them.</p>
+<div class="callout tip"><span class="title">Search before you open or export</span>
+After changing a filter, click <span class="ui">Search</span> before you open a row or export. Otherwise the order lines or the file may not match the table on screen.</div>
+<h2 id="counts">2. Read the counts</h2>
+<p>The boxes above the table cover everything that matches, not only the page you are on: items with open orders, open orders, open order lines, overdue lines and the age of the oldest open order.</p>
+<h2 id="columns">3. Read a row</h2>
+<ul>
+  <li><span class="ui">Ordered</span>, <span class="ui">Delivered</span>, <span class="ui">Closed</span>, <span class="ui">Pending</span>: totals for that item in that unit.</li>
+  <li><span class="ui">On order</span>: what you have set aside for these lines on submitted Purchase Orders not yet copied into a purchase. A dash means nothing.</li>
+  <li><span class="ui">On work orders</span>: shown when your company uses Work Orders and something is being made for these lines.</li>
+  <li><span class="ui">Orders</span>, <span class="ui">Customers</span>: how many of each are behind the row.</li>
+  <li><span class="ui">Earliest expected</span>: the soonest delivery date a customer is waiting for.</li>
+  <li><span class="ui">Overdue</span>: lines whose expected delivery date has passed. A line due today is not overdue.</li>
+</ul>
+<p>Units are never added together. The same item ordered in <em>Box</em> and in <em>Pcs</em> appears as two rows.</p>
+<h2 id="lines">4. Open the orders behind a row</h2>
+<p>Click the arrow on a row. You see each order line, soonest expected delivery first, with the customer, the customer’s PO number, the dates and the quantities.</p>
+<figure><img src="img/row-open.png" alt="A row opened to show the two order lines behind it" loading="lazy"></figure>
+<p>Click an order number to open that order. Its <span class="ui">Delivery</span> panel shows the same quantities, and is where you close a remainder that will not be delivered (you need the <span class="ui">Edit</span> right on Sales Orders).</p>
+<figure><img src="img/order-delivery.png" alt="The Delivery panel of a Sales Order, part delivered" loading="lazy"></figure>
+<h2 id="export">5. Export</h2>
+<p>Point at <span class="ui">Export</span> and choose <span class="ui">CSV</span>, <span class="ui">Excel</span> or <span class="ui">PDF</span>. The file has a row for each item and unit, with its order lines under it. It holds up to 20,000 lines; past that it says it was cut, so narrow the filters.</p>
+<figure><img src="img/export.png" alt="The Export menu with CSV, Excel and PDF" loading="lazy"></figure>
+<div class="callout tip"><span class="title">More detail on any screen</span>
+This guide covers the main steps. BISage has its own user manual: click the <span class="ui">?</span> button at the top of any screen, or press <kbd>F1</kbd>. It opens at that screen’s page where there is one.</div>
+
+      <div id="pager"></div>
+    </main>
+    <aside class="toc" id="toc"></aside>
+  </div>
+</body>
+</html>

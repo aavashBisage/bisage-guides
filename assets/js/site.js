@@ -78,6 +78,11 @@
       { href: 'pharmacy/wastage.html', title: 'Expired and damaged stock' },
       { href: 'pharmacy/prescriptions.html', title: 'Prescriptions and prescribers' },
     ]},
+    { section: 'Open Orders by Item', pages: [
+      { href: 'open-orders/index.html', title: 'Overview' },
+      { href: 'open-orders/using.html', title: 'Using the report' },
+      { href: 'open-orders/connections.html', title: 'How other modules connect' },
+    ]},
   ];
 
   /**

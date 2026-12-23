@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Orders by Item · Open Orders by Item · BISage Guides</title>
+  <link rel="icon" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="menu-toggle" aria-label="Open the menu">&#9776;</button>
+    <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="BISage"> BISage <span>Guides</span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
+    <main>
+      <h1>Open Orders by Item</h1>
+      <p class="lead">How much of each item you still owe customers, and which orders are waiting for it.</p>
+<h2 id="what">What it answers</h2>
+<p>The report lists every item and unit that still has quantity to deliver on an open Sales Order. Open a row to see the customers and orders behind the figure.</p>
+<p>Use it to decide what to deliver first, to find orders that are late, and to answer a customer asking what is still to come.</p>
+<figure><img src="img/report.png" alt="The Open Orders by Item report with its filters, counts and one row per item" loading="lazy"></figure>
+<h2 id="find">Where to find it</h2>
+<p><span class="ui">Sales → Reports</span>, then the <span class="ui">Open Orders by Item</span> card. You need the <span class="ui">View</span> right on the report, and <span class="ui">Download</span> to export it.</p>
+<h2 id="open">What counts as open</h2>
+<p>A Sales Order line is listed while it has quantity <strong>pending</strong>:</p>
+<p><strong>Pending = Ordered − Delivered − Closed</strong></p>
+<p>The order must be <strong>submitted</strong>. These are left out:</p>
+<ul>
+  <li>drafts;</li>
+  <li>rejected and cancelled orders;</li>
+  <li>orders turned into a sale as a whole with <span class="ui">Convert to Sale</span>;</li>
+  <li>lines with nothing left to deliver;</li>
+  <li>orders at offices you cannot see.</li>
+</ul>
+<div class="callout tip"><span class="title">Older orders</span>
+The <span class="ui">Period</span> filter works on the <strong>order date</strong> and opens on the current fiscal year. An order from an earlier year that is still pending shows only after you widen the period.</div>
+<h2 id="next">In this guide</h2>
+<ul>
+  <li><a href="using.html">Using the report</a>: filters, rows, order lines and export.</li>
+  <li><a href="connections.html">How other modules connect</a>: what changes the figures and which screens rely on the same ones.</li>
+</ul>
+
+      <div id="pager"></div>
+    </main>
+    <aside class="toc" id="toc"></aside>
+  </div>
+</body>
+</html>
