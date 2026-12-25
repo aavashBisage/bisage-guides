@@ -80,8 +80,9 @@
     ]},
     { section: 'Open Orders by Item', pages: [
       { href: 'open-orders/index.html', title: 'Overview' },
-      { href: 'open-orders/using.html', title: 'Using the report' },
-      { href: 'open-orders/connections.html', title: 'How other modules connect' },
+      { href: 'open-orders/walkthrough.html', title: 'Walkthrough: one item' },
+      { href: 'open-orders/using.html', title: 'The report in detail' },
+      { href: 'open-orders/connections.html', title: 'What changes the numbers' },
     ]},
   ];
 

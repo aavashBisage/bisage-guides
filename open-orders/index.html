@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Open Orders by Item · Open Orders by Item · BISage Guides</title>
+  <title>Open Orders by Item · BISage Guides</title>
   <link rel="icon" href="../assets/img/favicon.svg">
   <link rel="stylesheet" href="../assets/css/style.css">
   <script src="../assets/js/site.js" defer></script>
@@ -17,31 +17,48 @@
     <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
     <main>
       <h1>Open Orders by Item</h1>
-      <p class="lead">How much of each item you still owe customers, and which orders are waiting for it.</p>
-<h2 id="what">What it answers</h2>
-<p>The report lists every item and unit that still has quantity to deliver on an open Sales Order. Open a row to see the customers and orders behind the figure.</p>
-<p>Use it to decide what to deliver first, to find orders that are late, and to answer a customer asking what is still to come.</p>
-<figure><img src="img/report.png" alt="The Open Orders by Item report with its filters, counts and one row per item" loading="lazy"></figure>
+      <p class="lead">A list of what your customers have ordered and are still waiting for.</p>
+<h2 id="what">What it is for</h2>
+<p>Sunita orders 10 boxes of tea. You have only 4 in the shop, so you deliver those today. <strong>You still owe Sunita 6 boxes.</strong></p>
+<p>With one customer that is easy to remember. With fifty it is not. This report keeps the list for you: for every item, how much you still owe and who is waiting for it.</p>
+<p>Use it when you want to know:</p>
+<ul>
+  <li>What do we still have to deliver?</li>
+  <li>Which orders are late?</li>
+  <li>A customer is on the phone: what are they still waiting for?</li>
+</ul>
+<div class="callout tip"><span class="title">You cannot break anything here</span>
+The report only shows information. Searching, opening rows and exporting never change an order or your stock.</div>
+
+<h2 id="words">Words used in this guide</h2>
+<table>
+  <tr><th>Word</th><th>Meaning</th></tr>
+  <tr><td>Item</td><td>Something you sell, such as a 500 g jar of tea.</td></tr>
+  <tr><td>Unit</td><td>How the item is counted: box, piece, kg and so on.</td></tr>
+  <tr><td>Sales Order</td><td>The record of what a customer has asked you for. It is not a bill, and nothing has left your shop yet.</td></tr>
+  <tr><td>Submitted</td><td>The order is finished and confirmed. Before that it is a <em>draft</em>, and drafts are not in this report.</td></tr>
+  <tr><td>Order line</td><td>One item on an order. An order for tea and rice has two lines.</td></tr>
+  <tr><td>Delivery Challan</td><td>The note that goes with the goods when you send them to the customer.</td></tr>
+  <tr><td>Pending</td><td>What you still owe the customer.</td></tr>
+  <tr><td>Closed</td><td>What you have agreed will never be delivered, for example because the customer no longer wants it.</td></tr>
+  <tr><td>Open order</td><td>A submitted order that still has something pending.</td></tr>
+  <tr><td>Overdue</td><td>Late: the date you were expected to deliver has passed.</td></tr>
+</table>
+
 <h2 id="find">Where to find it</h2>
-<p><span class="ui">Sales → Reports</span>, then the <span class="ui">Open Orders by Item</span> card. You need the <span class="ui">View</span> right on the report, and <span class="ui">Download</span> to export it.</p>
-<h2 id="open">What counts as open</h2>
-<p>A Sales Order line is listed while it has quantity <strong>pending</strong>:</p>
-<p><strong>Pending = Ordered − Delivered − Closed</strong></p>
-<p>The order must be <strong>submitted</strong>. These are left out:</p>
-<ul>
-  <li>drafts;</li>
-  <li>rejected and cancelled orders;</li>
-  <li>orders turned into a sale as a whole with <span class="ui">Convert to Sale</span>;</li>
-  <li>lines with nothing left to deliver;</li>
-  <li>orders at offices you cannot see.</li>
-</ul>
-<div class="callout tip"><span class="title">Older orders</span>
-The <span class="ui">Period</span> filter works on the <strong>order date</strong> and opens on the current fiscal year. An order from an earlier year that is still pending shows only after you widen the period.</div>
-<h2 id="next">In this guide</h2>
-<ul>
-  <li><a href="using.html">Using the report</a>: filters, rows, order lines and export.</li>
-  <li><a href="connections.html">How other modules connect</a>: what changes the figures and which screens rely on the same ones.</li>
-</ul>
+<ol class="steps">
+  <li>In the left menu, open <span class="ui">Sales</span>, then <span class="ui">Reports</span>.</li>
+  <li>Under <strong>Documents</strong>, click the <span class="ui">Open Orders by Item</span> card.</li>
+</ol>
+<p>No such card? Your user does not have permission for it. Ask your administrator for the <span class="ui">View</span> right on this report.</p>
+<figure><img src="img/report.png" alt="The Open Orders by Item report with its filters, counts and one row per item" loading="lazy"><figcaption>Each row is one item. The bold <strong>Pending</strong> number is how much of it you still owe.</figcaption></figure>
+
+<h2 id="next">Where to start</h2>
+<div class="cards">
+  <a class="card" href="walkthrough.html"><strong>Walkthrough</strong><span>New here? Follow one item step by step.</span></a>
+  <a class="card" href="using.html"><strong>The report in detail</strong><span>Every filter and column, and what to check when something looks wrong.</span></a>
+  <a class="card" href="connections.html"><strong>What changes the numbers</strong><span>Optional: how orders, deliveries and other screens affect the report.</span></a>
+</div>
 
       <div id="pager"></div>
     </main>
