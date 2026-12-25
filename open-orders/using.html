@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Using the report · Open Orders by Item · BISage Guides</title>
+  <title>The report in detail · Open Orders by Item · BISage Guides</title>
   <link rel="icon" href="../assets/img/favicon.svg">
   <link rel="stylesheet" href="../assets/css/style.css">
   <script src="../assets/js/site.js" defer></script>
@@ -16,32 +16,74 @@
   <div class="layout">
     <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
     <main>
-      <h1>Using the report</h1>
-      <p class="lead">Search, read a row, open the orders behind it and export the result.</p>
-<h2 id="filter">1. Filter</h2>
-<p>Choose a <span class="ui">Period</span>, <span class="ui">Office</span>, <span class="ui">Customer</span> or <span class="ui">Item</span> (name or code, part of it is enough), then click <span class="ui">Search</span>. <span class="ui">Reset</span> clears them.</p>
-<div class="callout tip"><span class="title">Search before you open or export</span>
-After changing a filter, click <span class="ui">Search</span> before you open a row or export. Otherwise the order lines or the file may not match the table on screen.</div>
-<h2 id="counts">2. Read the counts</h2>
-<p>The boxes above the table cover everything that matches, not only the page you are on: items with open orders, open orders, open order lines, overdue lines and the age of the oldest open order.</p>
-<h2 id="columns">3. Read a row</h2>
-<ul>
-  <li><span class="ui">Ordered</span>, <span class="ui">Delivered</span>, <span class="ui">Closed</span>, <span class="ui">Pending</span>: totals for that item in that unit.</li>
-  <li><span class="ui">On order</span>: what you have set aside for these lines on submitted Purchase Orders not yet copied into a purchase. A dash means nothing.</li>
-  <li><span class="ui">On work orders</span>: shown when your company uses Work Orders and something is being made for these lines.</li>
-  <li><span class="ui">Orders</span>, <span class="ui">Customers</span>: how many of each are behind the row.</li>
-  <li><span class="ui">Earliest expected</span>: the soonest delivery date a customer is waiting for.</li>
-  <li><span class="ui">Overdue</span>: lines whose expected delivery date has passed. A line due today is not overdue.</li>
-</ul>
-<p>Units are never added together. The same item ordered in <em>Box</em> and in <em>Pcs</em> appears as two rows.</p>
-<h2 id="lines">4. Open the orders behind a row</h2>
-<p>Click the arrow on a row. You see each order line, soonest expected delivery first, with the customer, the customer’s PO number, the dates and the quantities.</p>
-<figure><img src="img/row-open.png" alt="A row opened to show the two order lines behind it" loading="lazy"></figure>
-<p>Click an order number to open that order. Its <span class="ui">Delivery</span> panel shows the same quantities, and is where you close a remainder that will not be delivered (you need the <span class="ui">Edit</span> right on Sales Orders).</p>
-<figure><img src="img/order-delivery.png" alt="The Delivery panel of a Sales Order, part delivered" loading="lazy"></figure>
-<h2 id="export">5. Export</h2>
-<p>Point at <span class="ui">Export</span> and choose <span class="ui">CSV</span>, <span class="ui">Excel</span> or <span class="ui">PDF</span>. The file has a row for each item and unit, with its order lines under it. It holds up to 20,000 lines; past that it says it was cut, so narrow the filters.</p>
+      <h1>The report in detail</h1>
+      <p class="lead">What each filter and column means, how to save the list as a file, and what to check when something looks wrong.</p>
+<p>First time here? Do the <a href="walkthrough.html">walkthrough</a> first. This page is for looking things up.</p>
+<h2 id="filter">Make the list shorter</h2>
+<p>Fill in one or more boxes at the top, then click <span class="ui">Search</span>.</p>
+<table>
+  <tr><th>Box</th><th>What to put in it</th></tr>
+  <tr><td>Period (order date)</td><td>When the customer <strong>ordered</strong>, not when you deliver. It starts on the current fiscal year.</td></tr>
+  <tr><td>Office</td><td>One or more of your offices. You do not see this box if your company has one office.</td></tr>
+  <tr><td>Customer</td><td>Part of the customer’s name.</td></tr>
+  <tr><td>Item</td><td>Part of the item’s name or its code.</td></tr>
+</table>
+<p><span class="ui">Reset</span> empties the boxes and goes back to the current fiscal year.</p>
+<div class="callout warn"><span class="title">Always click Search after changing a box</span>
+Until you do, the table still shows the old list. An opened row or an exported file may then not match it.</div>
+
+<h2 id="counts">The boxes above the table</h2>
+<p>They count everything your search found, not only the page you are looking at.</p>
+<table>
+  <tr><th>Box</th><th>What it tells you</th></tr>
+  <tr><td>Items with open orders</td><td>How many rows the list has. An item ordered in two units counts twice.</td></tr>
+  <tr><td>Open orders</td><td>How many orders are still waiting for something.</td></tr>
+  <tr><td>Open order lines</td><td>How many items are waiting on those orders, counted order by order.</td></tr>
+  <tr><td>Overdue lines</td><td>How many of those are late.</td></tr>
+  <tr><td>Oldest open order (days)</td><td>How long ago the oldest of these orders was made.</td></tr>
+</table>
+
+<h2 id="columns">The columns</h2>
+<table>
+  <tr><th>Column</th><th>What it tells you</th></tr>
+  <tr><td>Item, Unit</td><td>What was ordered and how it is counted. Boxes and pieces of the same item are two rows and are never added together.</td></tr>
+  <tr><td>Ordered</td><td>How much customers asked for, on orders that are still open.</td></tr>
+  <tr><td>Delivered</td><td>How much of that they already have.</td></tr>
+  <tr><td>Closed</td><td>How much of it will not be delivered.</td></tr>
+  <tr><td><strong>Pending</strong></td><td><strong>What you still owe:</strong> Ordered − Delivered − Closed.</td></tr>
+  <tr><td>On order</td><td>How much you are already buying from a supplier for these customers. A dash (—) means none.</td></tr>
+  <tr><td>On work orders</td><td>How much you are making yourselves for these customers. You see this column only when there is some.</td></tr>
+  <tr><td>Orders, Customers</td><td>How many orders and customers are behind the row.</td></tr>
+  <tr><td>Earliest expected</td><td>The first date one of these customers expects a delivery.</td></tr>
+  <tr><td>Overdue</td><td>How many lines are late. A delivery expected today is not late yet.</td></tr>
+</table>
+<p>Click the arrow on a row to see its orders. <span class="ui">Customer PO</span> there is the customer’s own number for the order, if they gave you one. Click an order number to open that order.</p>
+
+<h2 id="export">Save the list as a file</h2>
+<ol class="steps">
+  <li>Search for what you want in the file.</li>
+  <li>Move the mouse over <span class="ui">Export</span>, at the top right.</li>
+  <li>Click <span class="ui">Excel</span> to work on the list, <span class="ui">PDF</span> to print or send it, or <span class="ui">CSV</span> for use in another program.</li>
+</ol>
 <figure><img src="img/export.png" alt="The Export menu with CSV, Excel and PDF" loading="lazy"></figure>
+<p>The file has every item your search found, with its orders underneath. You need the <span class="ui">Download</span> right on this report. A very long list (over 20,000 order lines) is cut short and BISage tells you so: search for less and export again.</p>
+
+<h2 id="wrong">If something looks wrong</h2>
+<h3>The list is empty, or an order is missing</h3>
+<p>Check these in order:</p>
+<ol>
+  <li><strong>Is it an older order?</strong> The list starts with this fiscal year only. Choose an earlier start date in <span class="ui">Period</span> and click <span class="ui">Search</span>.</li>
+  <li><strong>Is another box still filled in?</strong> Click <span class="ui">Reset</span>.</li>
+  <li><strong>Is the order still a draft?</strong> It appears once it is submitted.</li>
+  <li><strong>Is it finished?</strong> Orders that are fully delivered, closed, turned into a sale, rejected or cancelled are not listed.</li>
+  <li><strong>Does it belong to another office?</strong> You see only the offices you have access to.</li>
+</ol>
+<h3>I sent the goods, but Pending has not gone down</h3>
+<p>The delivery challan is probably still a draft or waiting for approval. It counts once it is final. Also check that it was made <strong>from the order</strong>, with the truck icon: a challan made on its own is not linked to the order.</p>
+<h3>The same item is listed twice</h3>
+<p>It was ordered in two units, such as box and piece. Each unit has its own row.</p>
+<h3>It says “The orders could not be read just now”</h3>
+<p>Click <span class="ui">Try again</span>.</p>
 <div class="callout tip"><span class="title">More detail on any screen</span>
 This guide covers the main steps. BISage has its own user manual: click the <span class="ui">?</span> button at the top of any screen, or press <kbd>F1</kbd>. It opens at that screen’s page where there is one.</div>
 

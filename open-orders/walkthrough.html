@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Walkthrough: one item · Open Orders by Item · BISage Guides</title>
+  <link rel="icon" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <button class="menu-toggle" aria-label="Open the menu">&#9776;</button>
+    <a class="brand" href="../index.html"><img src="../assets/img/logo.png" alt="BISage"> BISage <span>Guides</span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
+    <main>
+      <h1>Walkthrough: one item</h1>
+      <p class="lead">Find out how much tea you still owe, who is waiting for it, and what to do next.</p>
+<h2 id="story">The story</h2>
+<p>Two customers have ordered <strong>Tokla Tea Jar 500gm</strong>, and each has had only part of it so far:</p>
+<table>
+  <tr><th>Customer</th><th>Ordered</th><th>Delivered so far</th><th>Still waiting for</th></tr>
+  <tr><td>Sunita Gurung</td><td>10 boxes</td><td>4 boxes</td><td><strong>6 boxes</strong></td></tr>
+  <tr><td>Sita Timsina</td><td>5 boxes</td><td>3 boxes</td><td><strong>2 boxes</strong></td></tr>
+  <tr><td>Together</td><td>15 boxes</td><td>7 boxes</td><td><strong>8 boxes</strong></td></tr>
+</table>
+<p>The screenshots below show these same numbers. The names are sample data: on your own screen, use an item your customers have ordered. Click a screenshot to enlarge it.</p>
+
+<h2 id="open">1. Open the report</h2>
+<ol class="steps">
+  <li>Check that the company and office at the top of the screen are yours.</li>
+  <li>In the left menu, open <span class="ui">Sales</span>, then <span class="ui">Reports</span>.</li>
+  <li>Under <strong>Documents</strong>, click the <span class="ui">Open Orders by Item</span> card.</li>
+</ol>
+<p>The report fills in by itself, with one row for each item you still owe.</p>
+<figure><img src="img/report.png" alt="The report as it opens, with one row per item" loading="lazy"></figure>
+
+<h2 id="find">2. Find the item</h2>
+<ol class="steps">
+  <li>Type part of the name in the <span class="ui">Item</span> box. Here, <em>Tokla</em>.</li>
+  <li>Click <span class="ui">Search</span>. Only that item is left in the list.</li>
+</ol>
+
+<h2 id="read">3. See how much you owe</h2>
+<p>Read the row from left to right:</p>
+<ul>
+  <li><span class="ui">Ordered</span> <strong>15</strong>: what the customers asked for, added together.</li>
+  <li><span class="ui">Delivered</span> <strong>7</strong>: what they already have.</li>
+  <li><span class="ui">Closed</span> <strong>0</strong>: nothing has been called off.</li>
+  <li><span class="ui">Pending</span> <strong>8</strong>: what you still owe. 15 − 7 − 0 = 8.</li>
+</ul>
+
+<h2 id="who">4. See who is waiting</h2>
+<p>Click the arrow at the start of the row. The orders behind the number open underneath, with the earliest expected delivery first.</p>
+<figure><img src="img/row-open.png" alt="The Tokla Tea row opened to show two orders, with 2 and 6 boxes pending" loading="lazy"><figcaption>Sita is waiting for 2 boxes and Sunita for 6: the 8 boxes in the row above.</figcaption></figure>
+<p>Now you know who to serve first: Sita’s delivery is expected on 23/12, a week before Sunita’s.</p>
+
+<h2 id="order">5. Open one order</h2>
+<ol class="steps">
+  <li>Click the order number, here <em>SO-2026-007</em>. Sita’s order opens.</li>
+  <li>Scroll down to <span class="ui">Delivery</span>. It shows the same numbers for this order alone.</li>
+</ol>
+<figure><img src="img/order-delivery.png" alt="The Delivery section of one order: 5 ordered, 3 delivered, 2 pending" loading="lazy"></figure>
+
+<h2 id="act">6. Decide what to do</h2>
+<p>The report tells you what is waiting. You act on it in the <strong>order</strong>:</p>
+<table>
+  <tr><th>What is happening</th><th>What to do</th></tr>
+  <tr><td>You have the goods and are sending them</td><td>Open <span class="ui">Sales → Sales Orders</span> and click the truck icon (<span class="ui">Create Delivery Challan</span>) on the order’s row.</td></tr>
+  <tr><td>The customer is buying them at the counter</td><td>In <span class="ui">Sales → Sales Orders</span>, click <span class="ui">Convert to Sale</span> on the order’s row.</td></tr>
+  <tr><td>You do not have enough</td><td>Tell whoever does the buying. The order stays in the report until it is delivered.</td></tr>
+  <tr><td>The customer no longer wants the rest</td><td>In the order’s <span class="ui">Delivery</span> section, click <span class="ui">Close remainder</span>, type the reason and confirm.</td></tr>
+</table>
+<p>If a button is missing, your user does not have permission for it. Ask your administrator.</p>
+<div class="callout warn"><span class="title">Closing is only for goods you will not deliver</span>
+<span class="ui">Close remainder</span> takes the rest of the order off this report. If the customer is still waiting, leave it open. Closed one by mistake? Click <span class="ui">Reopen</span> in the same place.</div>
+
+<h2 id="check">7. Check the report again</h2>
+<p>Open the report again and search for the item. Once Sita’s 2 boxes are delivered, her order is gone from the list and <span class="ui">Pending</span> has dropped from 8 to 6.</p>
+<p>That is all there is to it. When you need the other filters, or something looks wrong, see <a href="using.html">The report in detail</a>.</p>
+<div class="callout tip"><span class="title">More detail on any screen</span>
+This guide covers the main steps. BISage has its own user manual: click the <span class="ui">?</span> button at the top of any screen, or press <kbd>F1</kbd>. It opens at that screen’s page where there is one.</div>
+
+      <div id="pager"></div>
+    </main>
+    <aside class="toc" id="toc"></aside>
+  </div>
+</body>
+</html>
