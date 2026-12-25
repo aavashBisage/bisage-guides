@@ -45,24 +45,20 @@
       { href: 'job-card/index.html', title: 'Overview' },
       { href: 'job-card/walkthrough.html', title: 'Walkthrough: one vehicle\'s visit' },
     ]},
-    { section: 'Using job cards', pages: [
+    { section: 'Job Card: daily work', pages: [
       { href: 'job-card/list.html', title: 'The job card list' },
       { href: 'job-card/form.html', title: 'The job card form' },
-      { href: 'job-card/stages.html', title: 'Stages and moves' },
-      { href: 'job-card/printing.html', title: 'Printing and paper floor entry' },
-      { href: 'job-card/phone.html', title: 'On the phone: floor board' },
-      { href: 'job-card/gate-pass.html', title: 'Gate Pass' },
-    ]},
-    { section: 'Settings', pages: [
-      { href: 'job-card/setting.html', title: 'Job Card Setting' },
-      { href: 'job-card/master-lists.html', title: 'Master Lists' },
-    ]},
-    { section: 'Reports', pages: [
+      { href: 'job-card/stages.html', title: 'Stages and buttons' },
+      { href: 'job-card/printing.html', title: 'Printing and paper' },
+      { href: 'job-card/phone.html', title: 'On the phone' },
       { href: 'job-card/report.html', title: 'Job Card Report' },
+      { href: 'job-card/troubleshooting.html', title: 'If something looks wrong' },
+      { href: 'job-card/gate-pass.html', title: 'Gate Pass (optional)' },
     ]},
-    { section: 'Help', pages: [
-      { href: 'job-card/permissions.html', title: 'Permissions' },
-      { href: 'job-card/troubleshooting.html', title: 'Troubleshooting' },
+    { section: 'Job Card: setup', pages: [
+      { href: 'job-card/setting.html', title: 'Job Card Setting (for administrators)' },
+      { href: 'job-card/master-lists.html', title: 'Master Lists (for administrators)' },
+      { href: 'job-card/permissions.html', title: 'Permissions (for administrators)' },
     ]},
     { section: 'Pharmacy', pages: [
       { href: 'pharmacy/index.html', title: 'Overview' },

@@ -17,11 +17,15 @@
     <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
     <main>
       <h1>Permissions</h1>
-      <p class="lead">What each right lets a role do. Rights are given to roles under User Admin → Roles.</p>
+      <span class="role">For administrators</span>
+      <p class="lead">Who may do what on a job card. A missing permission is the usual reason a member of staff cannot see a button.</p>
+
+      <p>You give permissions to a <strong>role</strong>, such as Cashier, and then give the role to people. Roles are under
+        <span class="ui">User Admin → Roles</span>. Starting from nothing? Copy <a href="#example-roles">the example roles</a> below.</p>
 
       <h2 id="job-card">Job Card</h2>
       <table>
-        <tr><th>Right</th><th>Effect</th></tr>
+        <tr><th>Permission</th><th>What it allows</th></tr>
         <tr><td><strong>View</strong></td><td>See the list and open job cards read-only. Enough for the floor board and short card.</td></tr>
         <tr><td><strong>Create</strong></td><td>Create job cards</td></tr>
         <tr><td><strong>Edit</strong></td><td>Change job cards, save diagnostics, powertrain details, estimate and QC, add and remove photos, record the customer's answer, post floor details, link a Gate Pass In, add report notes, and every stage move except approve</td></tr>
@@ -30,9 +34,9 @@
         <tr><td><strong>Download</strong></td><td>Print the job card</td></tr>
       </table>
 
-      <h2 id="other">Rights from other screens</h2>
+      <h2 id="other">Permissions from other screens</h2>
       <table>
-        <tr><th>To…</th><th>You also need</th></tr>
+        <tr><th>To do this</th><th>The role also needs</th></tr>
         <tr><td>Send a job card to POS</td><td>POS <strong>Create</strong></td></tr>
         <tr><td>Fill a job card from Stock Records</td><td>Stock Record <strong>View</strong></td></tr>
         <tr><td>List Gate Pass In numbers</td><td>Gate Pass <strong>View</strong></td></tr>
@@ -44,7 +48,7 @@
       <h2 id="example-roles">An example set of roles</h2>
       <p>The walkthrough uses four roles like these. Yours may differ.</p>
       <table>
-        <tr><th>Role</th><th>Rights</th></tr>
+        <tr><th>Role</th><th>Permissions</th></tr>
         <tr><td>Service advisor</td><td>Job Card View, Create, Edit, Delete, Download · Job Card Report View · CRM Customers View, Create</td></tr>
         <tr><td>Supervisor</td><td>Job Card View, Edit, Approve, Download · Job Card Report View, Download · Job Card Setting View, Edit · Master Lists View</td></tr>
         <tr><td>Technician</td><td>Job Card View, Edit, Download</td></tr>

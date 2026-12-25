@@ -17,20 +17,21 @@
     <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
     <main>
       <h1>Job Card Report</h1>
-      <p class="lead">Every job card received in a period: when it came in, when it was promised and delivered, how late it
-        is, where it stands and what the customer pays. Left sidebar → <span class="ui">Job Card → Reports → Job Card Report</span>.</p>
+      <p class="lead">A list of all the vehicles you received in a period: which are late, where each one stands, and what customers pay.</p>
 
       <figure><img src="img/53-report.png" alt="The Job Card Report for the current month" loading="lazy"></figure>
 
+      <p>In the left menu, open <span class="ui">Job Card → Reports</span> and click <span class="ui">Job Card Report</span>. The report only shows information: it cannot change a job card, apart from the notes you add.</p>
+
       <h2 id="columns">What the report shows</h2>
-      <p>One row is one job card, read live from the job cards themselves.</p>
+      <p>One row is one job card. The figures are always up to date.</p>
       <table>
         <tr><th>Column</th><th>What it shows</th></tr>
         <tr><td>Job Card No.</td><td>Click it to open the job card</td></tr>
         <tr><td>Branch, Customer, Reg. No., Vehicle / Model</td><td>Who brought which vehicle, to which office</td></tr>
         <tr><td>Vehicle Category, Powertrain, Primary Fuel</td><td>As picked on the job card</td></tr>
         <tr><td>Received, Promised, Delivered</td><td>The key dates</td></tr>
-        <tr><td>Delay Days</td><td>Delivered: delivery date − promised date. Still open: today − promised date, marked <em>(open)</em>. Never below 0; empty when no date was promised or the job card was cancelled.</td></tr>
+        <tr><td>Delay Days</td><td>How many days late. If the vehicle is still with you, it counts up to today and says <em>(open)</em>. On time or early shows 0. Empty when no date was promised or the job card was cancelled.</td></tr>
         <tr><td>Warranty, Service Advisor, Technician, Status</td><td>As on the job card</td></tr>
         <tr><td>Amount</td><td>What the customer pays, including VAT. Warranty, Internal and Goodwill lines are not counted.</td></tr>
         <tr><td>Comments</td><td>How many notes the job card has and the latest one</td></tr>
@@ -45,8 +46,7 @@
         <li>Type in the search box to find a job card number, registration, customer or model.</li>
         <li>Click <span class="ui">Search</span>. <span class="ui">Clear</span> goes back to the current month.</li>
       </ol>
-      <p>With no dates the report covers the last 12 months. Filters are kept in the page address, so a bookmarked link opens
-        the same view. At most 5,000 job cards are shown at a time.</p>
+      <p>With no dates, the report covers the last 12 months. It shows at most 5,000 job cards, so choose shorter dates if you have more.</p>
 
       <h2 id="notes">How to read or add a note</h2>
       <ol class="steps">
@@ -54,13 +54,12 @@
         <li>Type your note (up to 500 characters) and click <span class="ui">Add note</span>.</li>
       </ol>
       <figure><img src="img/54-report-notes.png" alt="The notes dialog of a job card" loading="lazy"></figure>
-      <p>A note cannot be edited or deleted: to correct one, add a new note. Adding needs the Job Card <strong>Edit</strong>
-        right and working in the job card's own office. Notes can be added at any stage, including Closed.</p>
+      <p>A note cannot be edited or deleted: to correct one, add a new note. You can add one even after the job card is closed, but only from the office it belongs to.</p>
 
       <h2 id="export">Export and print</h2>
       <p><span class="ui">Export</span> gives every row as filtered, in <strong>Excel</strong> or <strong>PDF</strong> (with the
         period, filters and a Total row) or <strong>CSV</strong>. Only visible columns are exported, and dates are in your
-        company's calendar. It needs the Job Card Report <strong>Download</strong> right.
+        company's calendar. No <span class="ui">Export</span> button? Ask your administrator for permission.
         <span class="ui">Print</span> prints only the page of rows on screen; use Export → PDF for the whole report.</p>
 
       <div id="pager"></div>

@@ -116,4 +116,4 @@ Update this table when a guide changes.
 |---|---|
 | Open Orders by Item | Yes, the model for structure and wording. Its screenshots have no red boxes yet, and its steps were checked against the code and manual, not in the application |
 | Pharmacy | Mostly. The walkthrough does not show how to set the selling price, and administrator topics are mixed into daily pages |
-| Job Card | Partly. It has no word list, many abbreviations are not explained, and its administrator pages are not marked |
+| Job Card | Yes. Its extra page is “Gate Pass (optional)”. The screenshots of the estimate were taken before the **Disc %** column was added, and the steps have not been tried in the app since the rewrite |
