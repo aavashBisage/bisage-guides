@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>On the phone: floor board · Job Card · BISage Guides</title>
+  <title>On the phone · Job Card · BISage Guides</title>
   <link rel="icon" href="../assets/img/favicon.svg">
   <link rel="stylesheet" href="../assets/css/style.css">
   <script src="../assets/js/site.js" defer></script>
@@ -16,44 +16,35 @@
   <div class="layout">
     <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
     <main>
-      <h1>On the phone: floor board and short card</h1>
-      <p class="lead">Floor supervisors and technicians can follow and move job cards in a phone's browser, on two slim
-        screens. Sign in to BISage on the phone as usual.</p>
+      <h1>On the phone</h1>
+      <p class="lead">See and move job cards on a phone, without walking to a computer.</p>
+<p>There are two simple phone screens: the <strong>floor board</strong> lists the vehicles in the workshop, and the <strong>short card</strong> shows one vehicle. Open BISage in the phone’s browser and sign in as usual.</p>
 
-      <h2 id="floor-board">Floor board</h2>
-      <figure class="phone"><img src="img/60-floor-board.png" alt="The floor board on a phone, sections per stage" loading="lazy"></figure>
-      <p>Click <span class="ui">Floor board</span> at the top of the Job Card list. It shows the job cards on the floor,
-        one section per stage: <strong>Assigned</strong>, <strong>In Progress</strong>, <strong>Awaiting Parts</strong>,
-        <strong>QC Pending</strong>, <strong>Ready for Delivery</strong> and <strong>On Hold</strong>, plus
-        <strong>Submitted</strong> when floor entry is on Paper. Each section shows how many job cards it holds and the
-        newest 20; <span class="ui">See all … in the list</span> opens the rest.</p>
-      <p>Each card shows the registration, number, model, customer, technician and received date. On Paper floor entry, a
-        job card whose floor details are not posted yet is flagged <em>Floor details pending</em>.</p>
-      <ul>
-        <li><span class="ui">Assigned to me</span> shows only your own job cards (when your login is linked to your employee record).</li>
-        <li>The board reads itself again every minute while it is on screen. <span class="ui">Refresh</span> reads it now; <span class="ui">List</span> goes back to the list.</li>
-      </ul>
+<h2 id="floor-board">The floor board</h2>
+<ol class="steps">
+  <li>Open <span class="ui">Job Card → Job Card</span>.</li>
+  <li>Tap <span class="ui">Floor board</span> at the top.</li>
+</ol>
+<figure class="phone"><img src="img/60-floor-board.png" alt="The floor board on a phone, with the vehicles grouped by stage" loading="lazy"></figure>
+<p>The vehicles are grouped by stage, so you can see at a glance what is being repaired and what is ready to go.</p>
+<ul>
+  <li><span class="ui">Assigned to me</span> shows only your own jobs.</li>
+  <li>The board updates by itself every minute. <span class="ui">Refresh</span> updates it now.</li>
+  <li>Each group shows the newest 20. <span class="ui">See all … in the list</span> shows the rest.</li>
+  <li><span class="ui">List</span> goes back to the ordinary list.</li>
+</ul>
 
-      <h2 id="short-card">Short card</h2>
-      <figure class="phone"><img src="img/61-short-card.png" alt="The short card of an In Progress job card on a phone" loading="lazy"></figure>
-      <p>Tap a job card on the board to open its short card: the stage, customer, vehicle, VIN, technician, received date,
-        complaint, condition on arrival and accessories. <span class="ui">Full form</span> opens the whole job card;
-        <span class="ui">Board</span> goes back.</p>
-      <table>
-        <tr><th>Button or section</th><th>What it does</th></tr>
-        <tr><td><span class="ui">Post floor details</span></td><td>Paper floor entry only: marks the floor details as posted</td></tr>
-        <tr><td>Stage buttons</td><td>Approve, Start Work, Waiting for Parts, Parts Arrived, Send to QC, QC Passed, Back to Work, Hold, Release, Cancel Job and Close Job, each only where the full job card would offer it. Cancel, Hold, Close and Back to Work ask you to confirm first.</td></tr>
-        <tr><td>Diagnostics</td><td>The diagnostics checklist, saved with <span class="ui">Save diagnostics</span></td></tr>
-        <tr><td>QC</td><td>The QC checklist, from QC Pending on, saved with <span class="ui">Save QC</span></td></tr>
-        <tr><td>Photos</td><td><span class="ui">Add photo</span> asks the phone for its camera</td></tr>
-      </table>
-      <p>The moves follow the same rules as the full job card, and a refused move shows its reason. Leaving the short card
-        with unsaved answers asks before discarding them.</p>
-      <div class="callout">
-        <span class="title">Done in the full form</span>
-        Creating and editing a job card, Submit, Reject, Delete, Re-check QC, the estimate and the customer's answer,
-        powertrain details, billing, delivery, printing and the Gate Pass link.
-      </div>
+<h2 id="short-card">The short card</h2>
+<p>Tap a vehicle on the board. You see the customer, the complaint and the condition on arrival, with the buttons for the next step.</p>
+<figure class="phone"><img src="img/61-short-card.png" alt="The short card of a job in progress on a phone" loading="lazy"></figure>
+<table>
+  <tr><th>You can</th><th>How</th></tr>
+  <tr><td>Move the job on</td><td>Tap a button such as <span class="ui">Start Work</span> or <span class="ui">Send to QC</span>. They work as on the <a href="stages.html">full screen</a>.</td></tr>
+  <tr><td>Fill in the inspection</td><td>Answer the checks and tap <span class="ui">Save diagnostics</span></td></tr>
+  <tr><td>Fill in the quality check</td><td>Answer the checks and tap <span class="ui">Save QC</span></td></tr>
+  <tr><td>Take photos</td><td>Tap <span class="ui">Add photo</span>. The camera opens.</td></tr>
+</table>
+<p>For everything else, such as the estimate, the bill or handing back the vehicle, tap <span class="ui">Full form</span>. <span class="ui">Board</span> goes back to the floor board.</p>
 
       <div id="pager"></div>
     </main>

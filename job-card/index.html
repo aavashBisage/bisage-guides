@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Job Card — Overview · BISage Guides</title>
+  <title>Job Card · BISage Guides</title>
   <link rel="icon" href="../assets/img/favicon.svg">
   <link rel="stylesheet" href="../assets/css/style.css">
   <script src="../assets/js/site.js" defer></script>
@@ -17,62 +17,66 @@
     <nav class="sidebar" id="sidebar" aria-label="Guide"></nav>
     <main>
       <h1>Job Card</h1>
-      <p class="lead">A job card follows one vehicle through the workshop: received at the counter, inspected, approved,
-        repaired, checked, billed through POS and handed back to the customer.</p>
+      <p class="lead">One record that follows a vehicle through your workshop, from the counter until the customer rides it home.</p>
+<h2 id="what">What it is for</h2>
+<p>Nabin brings in his motorcycle. The rear brake is weak and it is due for a service. The person at the counter listens to him, someone else approves the work, a technician does the repair, a cashier takes the money.</p>
+<p>On paper, things get lost between those people: what did Nabin complain about, did he agree to the price, has anyone checked the brake?</p>
+<p>A <strong>job card</strong> keeps it all in one place. Everyone opens the same job card, does their part, and passes it on. <strong>One job card is one visit of one vehicle.</strong></p>
+<figure><img src="img/01-list.png" alt="The Job Card list with counts at the top and one row per job card" loading="lazy"><figcaption>The job card list. Each row is one visit, and <strong>Job Status</strong> shows how far it has got.</figcaption></figure>
 
-      <figure>
-        <img src="img/01-list.png" alt="The Job Card list with stage counts at the top" loading="lazy">
-        <figcaption>The Job Card list. The cards at the top count the job cards at each stage.</figcaption>
-      </figure>
+<h2 id="words">Words used in this guide</h2>
+<table>
+  <tr><th>Word</th><th>Meaning</th></tr>
+  <tr><td>Stage</td><td>How far the job card has got, such as <em>Draft</em> or <em>In Progress</em>. The screen calls it <em>Job Status</em>.</td></tr>
+  <tr><td>Draft</td><td>Saved, but still being filled in. Nobody else needs to act on it yet.</td></tr>
+  <tr><td>Submit</td><td>Send the job card to a supervisor to be approved.</td></tr>
+  <tr><td>VIN / Chassis No.</td><td>The long number stamped on the vehicle by its maker. No two vehicles have the same one. You also find it in the vehicle’s papers.</td></tr>
+  <tr><td>Registration No.</td><td>The number on the number plate.</td></tr>
+  <tr><td>Powertrain</td><td>What makes the vehicle move: its engine or motor, and its fuel or battery.</td></tr>
+  <tr><td>Powertrain Family</td><td>The kind of powertrain. <em>ICE/Fuel</em> is an ordinary petrol, diesel or gas engine. The electric and hybrid kinds are <a href="form.html#families">explained here</a>.</td></tr>
+  <tr><td>Diagnostics</td><td>The inspection: a list of things to look at before the repair.</td></tr>
+  <tr><td>Estimate</td><td>The list of parts and work with their prices, shown to the customer before you start.</td></tr>
+  <tr><td>Labour</td><td>Work you charge for, such as a service or a wash.</td></tr>
+  <tr><td>Consumable</td><td>Something used up during the job, such as grease or cleaning cloth.</td></tr>
+  <tr><td>Goodwill</td><td>Something you give the customer free of charge.</td></tr>
+  <tr><td>QC</td><td>Quality check: someone checks the repair before the vehicle goes back.</td></tr>
+  <tr><td>N/A</td><td>Not applicable: the check does not fit this vehicle.</td></tr>
+  <tr><td>POS</td><td>Point of sale: the screen where the cashier makes the bill and takes the payment.</td></tr>
+</table>
 
-      <h2 id="what">What a job card holds</h2>
-      <p>One job card is <strong>one visit of one vehicle</strong>. It records who brought the vehicle and what is wrong
-        with it, the vehicle's details, the inspection, the parts and labour the customer pays for, the quality check
-        before delivery, the bill and the delivery itself.</p>
-      <p>Each vehicle is saved once, by its <strong>VIN / chassis number</strong>. When the same vehicle comes back, its
-        details, owner and service history are found again from its VIN or registration number.</p>
+<h2 id="who">Who does what</h2>
+<p>Each person works on the same job card at their own step. In a small workshop one person may do several.</p>
+<table>
+  <tr><th>Who</th><th>What they do</th></tr>
+  <tr><td><span class="role">Service advisor</span></td><td>Meets the customer at the counter, fills in the job card, agrees the price, and hands the vehicle back.</td></tr>
+  <tr><td><span class="role">Supervisor</span></td><td>Approves the job card, chooses the technician, and does the quality check.</td></tr>
+  <tr><td><span class="role">Technician</span></td><td>Does the repair and writes down what was done.</td></tr>
+  <tr><td><span class="role">Cashier</span></td><td>Makes the bill and takes the payment.</td></tr>
+</table>
 
-      <h2 id="who">Who does what</h2>
-      <p>Several people work on the same job card, each at their own step:</p>
-      <table>
-        <tr><th>Role</th><th>What they do on the job card</th></tr>
-        <tr><td><span class="role">Service advisor</span></td><td>Receives the vehicle, writes the complaint, records the inspection, builds the estimate, gets the customer's answer, submits the job card, and delivers the vehicle.</td></tr>
-        <tr><td><span class="role">Supervisor</span></td><td>Approves (or rejects) the job card, assigns the technician, and fills in the QC checklist.</td></tr>
-        <tr><td><span class="role">Technician</span></td><td>Starts the work, records what was done, marks the parts installed, and sends the job card to QC.</td></tr>
-        <tr><td><span class="role">Cashier</span></td><td>Bills the job card through POS.</td></tr>
-      </table>
-      <p>Your company decides which role can do which step: see <a href="permissions.html">Permissions</a>.</p>
+<h2 id="stages">The path of a job card</h2>
+<div class="flow">
+  <span class="stage">Draft</span><span class="arrow">→</span><span class="stage">Submitted</span><span class="arrow">→</span>
+  <span class="stage">Assigned</span><span class="arrow">→</span><span class="stage">In Progress</span><span class="arrow">→</span>
+  <span class="stage">QC Pending</span><span class="arrow">→</span><span class="stage">Ready for Delivery</span><span class="arrow">→</span>
+  <span class="stage">Delivered</span><span class="arrow">→</span><span class="stage">Closed</span>
+</div>
+<p>You do not choose the stage yourself. You click a button such as <span class="ui">Start Work</span>, and the job card moves on. See <a href="stages.html">Stages and buttons</a>.</p>
 
-      <h2 id="stages">The stages</h2>
-      <div class="flow">
-        <span class="stage">Draft</span><span class="arrow">→</span>
-        <span class="stage">Submitted</span><span class="arrow">→</span>
-        <span class="stage">Assigned</span><span class="arrow">→</span>
-        <span class="stage">In Progress</span><span class="arrow">→</span>
-        <span class="stage">QC Pending</span><span class="arrow">→</span>
-        <span class="stage">Ready for Delivery</span><span class="arrow">→</span>
-        <span class="stage">Delivered</span><span class="arrow">→</span>
-        <span class="stage">Closed</span>
-      </div>
-      <p>A job card can also wait in <strong>Awaiting Parts</strong>, be paused <strong>On Hold</strong>, or be
-        <strong>Cancelled</strong>. Every stage and every button is explained in <a href="stages.html">Stages and moves</a>.</p>
+<h2 id="find">Where to find it</h2>
+<ol class="steps">
+  <li>In the left menu, click <span class="ui">Job Card</span>.</li>
+  <li>Click <span class="ui">Job Card</span> again underneath it. The list opens.</li>
+</ol>
+<p>Not in your menu? Your user does not have permission for it, or your company does not use it. Ask your administrator.</p>
 
-      <h2 id="find">Finding the screens</h2>
-      <table>
-        <tr><th>Screen</th><th>Where</th></tr>
-        <tr><td>Job Card list and form</td><td>Left sidebar → <span class="ui">Job Card → Job Card</span></td></tr>
-        <tr><td>Job Card Report</td><td>Left sidebar → <span class="ui">Job Card → Reports → Job Card Report</span></td></tr>
-        <tr><td>Job Card Setting</td><td>Left sidebar → <span class="ui">Job Card → Settings → Job Card Setting</span></td></tr>
-        <tr><td>Master Lists</td><td>Left sidebar → <span class="ui">Job Card → Settings → Master Lists</span></td></tr>
-      </table>
-
-      <h2 id="start">Where to start</h2>
-      <div class="cards">
-        <a class="card" href="walkthrough.html"><strong>Walkthrough</strong><span>Follow one motorcycle's service from the counter to closing the job card.</span></a>
-        <a class="card" href="form.html"><strong>The job card form</strong><span>Every section of the form, field by field.</span></a>
-        <a class="card" href="setting.html"><strong>Job Card Setting</strong><span>Which fields and checks each kind of vehicle is asked.</span></a>
-        <a class="card" href="troubleshooting.html"><strong>Troubleshooting</strong><span>What a message means and what to do about it.</span></a>
-      </div>
+<h2 id="start">Where to start</h2>
+<div class="cards">
+  <a class="card" href="walkthrough.html"><strong>Walkthrough</strong><span>New here? Follow Nabin’s motorcycle from start to finish.</span></a>
+  <a class="card" href="form.html"><strong>The job card form</strong><span>What to write in each part of the form.</span></a>
+  <a class="card" href="troubleshooting.html"><strong>If something looks wrong</strong><span>What a message means and what to do about it.</span></a>
+  <a class="card" href="setting.html"><strong>For administrators</strong><span>Settings, lists and permissions.</span></a>
+</div>
 
       <div id="pager"></div>
     </main>
